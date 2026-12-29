@@ -1,0 +1,1012 @@
+# 51 | 1a | International organisations
+o: Ismertesse, milyen kiemelkedően fontos nemzetközi szervezeteknek tagja Magyarország! Röviden mutassa be ezeket a szervezeteket!
+g: Name four organisations. For each give one aim and the year Hungary joined.
+w: tag = member
+w: csatlakozott = joined
+w: cél = aim, goal
+w: béke = peace
+w: biztonság = security
+w: együttműködés = cooperation
+w: székhely = headquarters, seat
+w: katonai = military
+s: Magyarország több fontos nemzetközi szervezet tagja. = Hungary is a member of several important international organisations.
+s: Az ENSZ az Egyesült Nemzetek Szervezete, a székhelye New Yorkban van. = The UN is the United Nations Organization, its headquarters are in New York.
+s: Az ENSZ célja a világbéke, Magyarország 1955 óta tagja. = The aim of the UN is world peace, Hungary has been a member since 1955.
+s: A NATO katonai és védelmi szövetség, Magyarország 1999-ben csatlakozott. = NATO is a military and defence alliance, Hungary joined in 1999.
+s: Az Európai Unióhoz 2004. május 1-jén csatlakoztunk. = We joined the European Union on 1 May 2004.
+s: Az EU célja a béke, a közös piac és az együttműködés. = The aim of the EU is peace, the common market and cooperation.
+s: Az Európa Tanács az emberi jogokat védi, a székhelye Strasbourgban van. = The Council of Europe protects human rights, its seat is in Strasbourg.
+s: Magyarország 1990 óta az Európa Tanács tagja. = Hungary has been a member of the Council of Europe since 1990.
+s: A visegrádi együttműködés tagjai Magyarország, Lengyelország, Csehország és Szlovákia. = The members of the Visegrád cooperation are Hungary, Poland, Czechia and Slovakia.
+q: Mikor csatlakozott Magyarország a NATO-hoz? | 1999 | 2004 | 1955
+q: Hol van az ENSZ székhelye? | New York | Strasbourg | Brüsszel
+q: Melyik szervezet védi elsősorban az emberi jogokat? | az Európa Tanács | a NATO | a V4
+
+# 52 | 1b | The Fundamental Law and its principles
+o: Mutassa be Magyarország Alaptörvényét és az abban megfogalmazott alkotmányos elveket!
+g: Say what it is, its two dates, its structure, then three or four principles.
+n: The Fundamental Law was amended twice in summer 2026 (16th and 17th amendments), and a new constitution is being discussed. Check the news once before the exam.
+w: elv = principle
+w: elfogadta = accepted, passed it
+w: hatályba lépett = came into force
+w: jogállam = state under the rule of law
+w: hatalom = power
+w: forrása = its source
+w: hatalommegosztás = separation of powers
+w: méltóság = dignity
+s: Az Alaptörvény Magyarország alkotmánya, az ország legfontosabb jogszabálya. = The Fundamental Law is the constitution of Hungary, the country's most important legal rule.
+s: Az Országgyűlés 2011 áprilisában fogadta el, és 2012. január 1-jén lépett hatályba. = The National Assembly passed it in April 2011 and it came into force on 1 January 2012.
+s: Az első része a Nemzeti hitvallás. = Its first part is the National Avowal.
+s: A további fő részei: Alapvetés, Szabadság és felelősség, Az állam. = Its other main parts are: Foundation, Freedom and Responsibility, The State.
+s: Magyarország független, demokratikus jogállam. = Hungary is an independent, democratic state under the rule of law.
+s: Magyarország államformája köztársaság. = Hungary's form of state is a republic.
+s: A közhatalom forrása a nép. = The source of public power is the people.
+s: A magyar állam a hatalom megosztásának elvén működik. = The Hungarian state works on the principle of the separation of powers.
+s: Az emberi méltóság sérthetetlen. = Human dignity is inviolable.
+s: Az Alaptörvény és a jogszabályok mindenkire kötelezőek. = The Fundamental Law and legal rules are binding on everyone.
+q: Mikor lépett hatályba az Alaptörvény? | 2012. január 1. | 1989. október 23. | 2004. május 1.
+q: Ki a közhatalom forrása? | a nép | a kormány | az elnök
+q: Mi Magyarország államformája? | köztársaság | királyság | szövetségi állam
+
+# 53 | 2a | The European Union
+o: Mutassa be az Európai Unió céljait és főbb intézményeit!
+g: Two aims, then four institutions with one task each.
+w: intézmény = institution
+w: tagállam = member state
+w: polgár = citizen
+w: áru = goods
+w: szabad mozgás = free movement
+w: közös = common, shared
+w: bizottság = commission, committee
+w: bíróság = court
+s: Az Európai Unió 27 európai ország szövetsége. = The European Union is an alliance of 27 European countries.
+s: Magyarország 2004. május 1. óta tagállam. = Hungary has been a member state since 1 May 2004.
+s: Az Unió legfontosabb célja a béke és a jólét. = The most important aim of the Union is peace and prosperity.
+s: A közös piacon szabadon mozoghatnak az emberek, az áruk, a szolgáltatások és a tőke. = In the common market people, goods, services and capital can move freely.
+s: Az Európai Parlament tagjait a polgárok választják öt évre. = The members of the European Parliament are elected by the citizens for five years.
+s: Az Európai Tanácsban az állam- és kormányfők döntenek a fő irányokról. = In the European Council the heads of state and government decide on the main directions.
+s: Az Európai Bizottság javasolja az új uniós jogszabályokat. = The European Commission proposes the new EU legislation.
+s: Az Európai Unió Tanácsában a tagállamok miniszterei ülnek. = The ministers of the member states sit in the Council of the European Union.
+s: Az Európai Unió Bírósága Luxembourgban működik. = The Court of Justice of the European Union works in Luxembourg.
+s: Az Unió közös pénze az euró, de Magyarországon még a forintot használjuk. = The common currency of the Union is the euro, but in Hungary we still use the forint.
+q: Hány tagállama van az EU-nak? | 27 | 28 | 15
+q: Ki javasolja az új uniós jogszabályokat? | az Európai Bizottság | az Európai Bíróság | a NATO
+q: Hány évre választják az Európai Parlament tagjait? | öt | négy | hét
+
+# 54 | 2b | The electoral system
+o: A magyar választási rendszer (képviseleti demokrácia, a választások lebonyolítása)
+g: Explain representative democracy in one sentence, then who votes, how often, and how the 199 seats are filled.
+n: The next general election is due in 2030. Election rules can change, so check them shortly before the exam.
+w: képviseleti demokrácia = representative democracy
+w: választójog = right to vote
+w: egyéni választókerület = single-member constituency
+w: pártlista = party list
+w: titkos = secret
+w: egyenlő = equal
+w: közvetlen = direct
+w: küszöb = threshold
+s: Magyarországon képviseleti demokrácia van. = There is representative democracy in Hungary.
+s: Ez azt jelenti, hogy a nép képviselőket választ, és ők döntenek. = This means that the people elect representatives and they decide.
+s: Négyévente, áprilisban vagy májusban van országgyűlési választás. = There is a parliamentary election every four years, in April or May.
+s: A választójog általános és egyenlő, a szavazás közvetlen és titkos. = The right to vote is universal and equal, the voting is direct and secret.
+s: Minden nagykorú magyar állampolgár szavazhat. = Every adult Hungarian citizen may vote.
+s: Az Országgyűlésnek 199 képviselője van. = The National Assembly has 199 members.
+s: 106 képviselőt egyéni választókerületben, 93 képviselőt országos listán választanak. = 106 members are elected in constituencies and 93 from national lists.
+s: Egy pártnak legalább öt százalék szavazat kell a parlamentbe jutáshoz. = A party needs at least five percent of the votes to get into parliament.
+s: A választás időpontját a köztársasági elnök tűzi ki. = The date of the election is set by the President of the Republic.
+s: Az utolsó országgyűlési választás 2026. április 12-én volt. = The last parliamentary election was on 12 April 2026.
+q: Hány tagja van az Országgyűlésnek? | 199 | 386 | 106
+q: Milyen gyakran van országgyűlési választás? | négyévente | ötévente | kétévente
+q: Mennyi a parlamenti küszöb egy pártnak? | 5% | 3% | 10%
+
+# 55 | 3a | Geography, form of state, currency, counties
+o: Ismertesse Magyarország földrajzi elhelyezkedését, államformáját, pénznemét és területi tagozódását!
+g: Four parts in the question, so four parts in your answer. The seven neighbours are easy points.
+n: Since 1 October 2026 the counties are officially called "megye" again. Books printed in 2023 to 2026 say "vármegye".
+w: medence = basin
+w: terület = territory, area
+w: lakos = inhabitant
+w: határ = border
+w: megye = county
+w: kerület = district (of Budapest)
+w: pénznem = currency
+w: község = village (administrative)
+s: Magyarország Közép-Európában, a Kárpát-medencében fekszik. = Hungary lies in Central Europe, in the Carpathian Basin.
+s: Területe körülbelül 93 000 négyzetkilométer, és körülbelül 9,5 millió lakosa van. = Its area is about 93,000 square kilometres and it has about 9.5 million inhabitants.
+s: Hét szomszédja van: Szlovákia, Ukrajna, Románia, Szerbia, Horvátország, Szlovénia és Ausztria. = It has seven neighbours: Slovakia, Ukraine, Romania, Serbia, Croatia, Slovenia and Austria.
+s: Két nagy folyója a Duna és a Tisza, legnagyobb tava a Balaton. = Its two big rivers are the Danube and the Tisza, its biggest lake is Balaton.
+s: A legmagasabb hegye a Kékes, 1014 méter. = Its highest mountain is Kékes, 1014 metres.
+s: Magyarország államformája köztársaság. = Hungary's form of state is a republic.
+s: Az ország hivatalos pénzneme a forint. = The country's official currency is the forint.
+s: Magyarország fővárosa Budapest, amely 23 kerületből áll. = The capital of Hungary is Budapest, which consists of 23 districts.
+s: Az ország területe fővárosra, megyékre, városokra és községekre tagozódik. = The territory of the country is divided into the capital, counties, towns and villages.
+s: Magyarországon 19 megye van. = There are 19 counties in Hungary.
+q: Hány szomszédja van Magyarországnak? | hét | öt | kilenc
+q: Hány megye van? | 19 | 23 | 7
+q: Mi a legmagasabb hegy? | Kékes | Gellért-hegy | Badacsony
+
+# 56 | 3b | Referendums
+o: Az országos, a területi és a helyi szintű népszavazás
+g: Define a referendum, then the national rules with their numbers, then one or two sentences on local and county level.
+w: népszavazás = referendum
+w: országos = national, countrywide
+w: helyi = local
+w: választópolgár = voter, elector
+w: elrendel = orders it
+w: érvényes = valid
+w: eredményes = successful, conclusive
+w: tiltott = prohibited
+s: A népszavazás a közvetlen demokrácia eszköze. = The referendum is a tool of direct democracy.
+s: A választópolgárok maguk döntenek egy fontos kérdésben. = The voters themselves decide on an important question.
+s: Az országos népszavazást az Országgyűlés rendeli el. = A national referendum is ordered by the National Assembly.
+s: Legalább 200 000 választópolgár kezdeményezésére kötelező elrendelni. = It must be ordered on the initiative of at least 200,000 voters.
+s: A köztársasági elnök, a Kormány vagy 100 000 választópolgár is kezdeményezheti. = The President, the Government or 100,000 voters may also initiate it.
+s: Érvényes, ha a választópolgárok több mint fele érvényesen szavazott. = It is valid if more than half of the voters cast a valid vote.
+s: Eredményes, ha az érvényesen szavazók több mint fele azonos választ adott. = It is conclusive if more than half of the valid voters gave the same answer.
+s: Nem lehet népszavazás például az Alaptörvény módosításáról és a költségvetésről. = There can be no referendum, for example, on amending the Fundamental Law or on the budget.
+s: Helyi népszavazást a település képviselő-testülete rendel el helyi ügyekben. = A local referendum is ordered by the representative body of the municipality in local matters.
+s: Területi népszavazást a megyei közgyűlés rendelhet el megyei ügyben. = A territorial referendum may be ordered by the county assembly in a county matter.
+q: Hány választópolgár kezdeményezésére kötelező az országos népszavazás? | 200 000 | 100 000 | 50 000
+q: Miről nem lehet népszavazás? | a költségvetésről | egy új iskoláról | egy helyi parkról
+q: Ki rendeli el az országos népszavazást? | az Országgyűlés | a rendőrség | a polgármester
+
+# 57 | 4a | National symbols and holidays
+o: Ismertesse Magyarország nemzeti jelképeit, nemzeti szimbólumait és ünnepeit!
+g: Flag, coat of arms, anthem, then the three national holidays with what each one remembers.
+w: jelkép = symbol
+w: zászló = flag
+w: címer = coat of arms
+w: himnusz = anthem
+w: szent korona = holy crown
+w: kettős kereszt = double cross
+w: kokárda = cockade (ribbon rosette)
+w: államalapítás = foundation of the state
+s: Magyarország nemzeti jelképei a zászló, a címer és a Himnusz. = The national symbols of Hungary are the flag, the coat of arms and the anthem.
+s: A zászló piros, fehér és zöld színű. = The flag is red, white and green.
+s: A piros az erő, a fehér a hűség, a zöld a remény jelképe. = Red is the symbol of strength, white of loyalty, green of hope.
+s: A címeren a Szent Korona, a hármas halom és a kettős kereszt látható. = On the coat of arms you can see the Holy Crown, the triple hill and the double cross.
+s: A Himnuszt Kölcsey Ferenc írta 1823-ban, a zenéjét Erkel Ferenc szerezte. = The anthem was written by Ferenc Kölcsey in 1823, its music was composed by Ferenc Erkel.
+s: Nemzeti szimbólum még a Szent Korona, a Szózat és a kokárda. = The Holy Crown, the Szózat and the cockade are also national symbols.
+s: Március 15-én az 1848-as forradalomra emlékezünk. = On 15 March we remember the revolution of 1848.
+s: Augusztus 20. az államalapítás és Szent István ünnepe, ez a hivatalos állami ünnep. = 20 August is the feast of the foundation of the state and of Saint Stephen, this is the official state holiday.
+s: Október 23-án az 1956-os forradalomra emlékezünk. = On 23 October we remember the revolution of 1956.
+q: Ki írta a Himnuszt? | Kölcsey Ferenc | Erkel Ferenc | Petőfi Sándor
+q: Melyik a hivatalos állami ünnep? | augusztus 20. | március 15. | október 23.
+q: Milyen színű a zászló felülről lefelé? | piros, fehér, zöld | zöld, fehér, piros | fehér, piros, zöld
+
+# 58 | 4b | The National Assembly
+o: Az Országgyűlés (az Országgyűlés feladatai, szervezeti és működési rendje, az országgyűlési képviselők jogállása)
+g: Three parts: tasks, organisation, and the status of members.
+n: Ágnes Forsthoffer has been Speaker since May 2026. Check office holders again just before the exam.
+w: népképviseleti = representing the people
+w: költségvetés = budget
+w: elnök = speaker, president
+w: ülés = sitting, session
+w: képviselőcsoport = parliamentary group (frakció)
+w: mentelmi jog = immunity
+w: ellenőriz = checks, supervises
+w: megbízatás = mandate, term of office
+s: Az Országgyűlés Magyarország legfőbb népképviseleti szerve. = The National Assembly is Hungary's supreme body of popular representation.
+s: Budapesten, a Parlament épületében működik. = It works in Budapest, in the Parliament building.
+s: 199 képviselője van, akiket négy évre választanak. = It has 199 members, who are elected for four years.
+s: Megalkotja az Alaptörvényt és a törvényeket, és elfogadja a költségvetést. = It makes the Fundamental Law and the laws, and passes the budget.
+s: Megválasztja a köztársasági elnököt és a miniszterelnököt. = It elects the President of the Republic and the Prime Minister.
+s: Ellenőrzi a Kormány munkáját. = It supervises the work of the Government.
+s: Az Országgyűlést az elnök vezeti, 2026 májusa óta Forsthoffer Ágnes. = The National Assembly is led by the speaker, since May 2026 Ágnes Forsthoffer.
+s: A képviselők bizottságokban és képviselőcsoportokban dolgoznak. = The members work in committees and parliamentary groups.
+s: Az ülések általában nyilvánosak. = The sittings are usually public.
+s: A képviselőknek mentelmi joguk van, és a köz érdekében dolgoznak. = The members have immunity and work in the public interest.
+q: Hány évre választják a képviselőket? | négy | öt | hat
+q: Mi NEM az Országgyűlés feladata? | ítéletet hozni egy perben | törvényeket alkotni | költségvetést elfogadni
+q: Mi a mentelmi jog? | a képviselők védettsége | a szavazás joga | a sztrájk joga
+
+# 59 | 5a | Origins, migration, conquest of the homeland
+o: A magyar nép eredete, vándorlása és a honfoglalás
+g: Follow the route: Ural, then the steppe, then the Carpathians, then 895 and Árpád.
+w: eredet = origin
+w: vándorlás = migration
+w: finnugor = Finno-Ugric
+w: törzs = tribe
+w: fejedelem = prince, chief
+w: őshaza = ancient homeland
+w: hon = homeland
+w: rokon = relative, related
+s: A magyar nyelv a finnugor nyelvcsaládhoz tartozik. = The Hungarian language belongs to the Finno-Ugric language family.
+s: Nyelvrokonaink például a finnek és az észtek. = Our language relatives are, for example, the Finns and the Estonians.
+s: A magyarok őshazája az Urál hegység vidékén volt. = The ancient homeland of the Hungarians was in the region of the Ural mountains.
+s: Innen nyugatra vándoroltak, és éltek Levédiában, majd Etelközben. = From here they migrated west, and lived in Levedia and then in Etelköz.
+s: A hét magyar törzs vérszerződést kötött. = The seven Hungarian tribes made a blood oath.
+s: A törzsek vezetője Árpád fejedelem lett. = Prince Árpád became the leader of the tribes.
+s: A honfoglalás 895-ben kezdődött. = The conquest of the homeland began in 895.
+s: A magyarok a Vereckei-hágón át érkeztek a Kárpát-medencébe. = The Hungarians arrived in the Carpathian Basin through the Verecke Pass.
+s: Utána hadjáratokat vezettek Európában, de 955-ben Augsburgnál vereséget szenvedtek. = Afterwards they led campaigns in Europe, but in 955 they were defeated at Augsburg.
+s: Ezután letelepedtek és földművelők lettek. = After this they settled down and became farmers.
+q: Mikor kezdődött a honfoglalás? | 895 | 1000 | 955
+q: Ki vezette a honfoglaló magyarokat? | Árpád | Szent István | Mátyás
+q: Hány magyar törzs volt? | hét | öt | tíz
+
+# 60 | 5b | How laws are made
+o: A jogalkotás, az Országgyűlés jogalkotó tevékenysége
+g: List the kinds of legal rules, then tell the life of a law in order: proposal, debate, vote, signature, publication.
+w: jogalkotás = law-making
+w: rendelet = decree
+w: törvényjavaslat = bill
+w: vita = debate
+w: többség = majority
+w: kétharmad = two thirds
+w: kihirdet = promulgates, publishes
+w: Magyar Közlöny = the official gazette
+s: Jogszabály a törvény, a kormányrendelet, a miniszteri rendelet és az önkormányzati rendelet. = Laws, government decrees, ministerial decrees and local government decrees are legal rules.
+s: Törvényt csak az Országgyűlés alkothat. = Only the National Assembly may make laws.
+s: Egyetlen jogszabály sem lehet ellentétes az Alaptörvénnyel. = No legal rule may be contrary to the Fundamental Law.
+s: Törvényt a köztársasági elnök, a Kormány, egy bizottság vagy egy képviselő kezdeményezhet. = A law may be initiated by the President, the Government, a committee or a member of parliament.
+s: Az Országgyűlés megvitatja a törvényjavaslatot, azután szavaz róla. = The National Assembly debates the bill, then votes on it.
+s: Az egyszerű törvényhez a jelen lévő képviselők több mint felének igen szavazata kell. = An ordinary law needs the yes votes of more than half of the members present.
+s: A sarkalatos törvényhez a jelen lévő képviselők kétharmada kell. = A cardinal law needs two thirds of the members present.
+s: Az Alaptörvény módosításához az összes képviselő kétharmada kell. = Amending the Fundamental Law needs two thirds of all members.
+s: A köztársasági elnök aláírja a törvényt, vagy egyszer visszaküldheti. = The President signs the law or may send it back once.
+s: A törvényt a Magyar Közlönyben hirdetik ki. = The law is promulgated in the Hungarian Gazette.
+q: Ki alkothat törvényt? | az Országgyűlés | a Kormány | a polgármester
+q: Hol hirdetik ki a törvényeket? | a Magyar Közlönyben | a rádióban | a Himnuszban
+q: Mi kell az Alaptörvény módosításához? | az összes képviselő kétharmada | a képviselők fele | népszavazás
+
+# 61 | 6a | Foundation of the state and the centuries after Saint Stephen
+o: Az államalapítás, a Szent István halála utáni évszázadok
+g: Stephen first (crown, church, counties), then one sentence each for four later kings.
+w: megkoronáz = crowns
+w: kereszténység = Christianity
+w: egyház = church
+w: püspökség = bishopric
+w: uralkodó = ruler
+w: tatárjárás = Mongol invasion
+w: kiadta = issued it
+w: kihalt = died out
+s: Géza fejedelem fia, István lett az első magyar király. = Stephen, the son of Prince Géza, became the first Hungarian king.
+s: Istvánt 1000-ben koronázták meg, a koronát a pápa küldte. = Stephen was crowned in 1000, the crown was sent by the Pope.
+s: István keresztény államot alapított. = Stephen founded a Christian state.
+s: Megyéket és püspökségeket szervezett, és templomokat építtetett. = He organised counties and bishoprics and had churches built.
+s: 1038-ban halt meg, 1083-ban szentté avatták. = He died in 1038 and was made a saint in 1083.
+s: Szent László és Könyves Kálmán megerősítette az államot. = Saint Ladislaus and Coloman the Learned strengthened the state.
+s: II. András 1222-ben kiadta az Aranybullát. = Andrew II issued the Golden Bull in 1222.
+s: 1241-ben jött a tatárjárás, utána IV. Béla újjáépítette az országot. = In 1241 came the Mongol invasion, after it Béla IV rebuilt the country.
+s: Az Árpád-ház 1301-ben kihalt. = The House of Árpád died out in 1301.
+s: Ezután Károly Róbert és Nagy Lajos alatt az ország erős és gazdag volt. = After this, under Charles Robert and Louis the Great, the country was strong and rich.
+q: Mikor koronázták meg Istvánt? | 1000 | 895 | 1222
+q: Ki adta ki az Aranybullát? | II. András | IV. Béla | Szent László
+q: Ki építette újjá az országot a tatárjárás után? | IV. Béla | Mátyás | Géza
+
+# 62 | 6b | The Government
+o: A kormány (megalakulása, megszűnése, főbb feladatai, és működése)
+g: Four parts in brackets: how it is formed, how it ends, tasks, how it works.
+n: Péter Magyar has been Prime Minister since May 2026. A 2026 amendment limits anyone to eight years in total as Prime Minister.
+w: végrehajtó hatalom = executive power
+w: megalakul = is formed
+w: kinevez = appoints
+w: bizalmatlanság = no confidence
+w: lemond = resigns
+w: minisztérium = ministry
+w: irányít = directs, manages
+w: felelős = responsible
+s: A Kormány a végrehajtó hatalom legfőbb szerve. = The Government is the supreme body of executive power.
+s: Tagjai a miniszterelnök és a miniszterek. = Its members are the Prime Minister and the ministers.
+s: A miniszterelnököt az Országgyűlés választja meg a köztársasági elnök javaslatára. = The Prime Minister is elected by the National Assembly on the proposal of the President.
+s: A minisztereket a miniszterelnök javaslatára a köztársasági elnök nevezi ki. = The ministers are appointed by the President on the proposal of the Prime Minister.
+s: A Kormány a miniszterek kinevezésével alakul meg. = The Government is formed when the ministers are appointed.
+s: 2026 májusa óta Magyar Péter a miniszterelnök. = Péter Magyar has been Prime Minister since May 2026.
+s: A Kormány irányítja a közigazgatást és rendeleteket alkot. = The Government directs public administration and makes decrees.
+s: Törvényjavaslatokat készít, és végrehajtja a törvényeket. = It prepares bills and carries out the laws.
+s: A Kormány az Országgyűlésnek felelős. = The Government is responsible to the National Assembly.
+s: Megszűnik, ha új Országgyűlés alakul, vagy ha a miniszterelnök lemond vagy meghal. = It ends when a new National Assembly is formed, or if the Prime Minister resigns or dies.
+s: Akkor is megszűnik, ha az Országgyűlés bizalmatlanságot fejez ki, és új miniszterelnököt választ. = It also ends if the National Assembly expresses no confidence and elects a new Prime Minister.
+q: Ki választja a miniszterelnököt? | az Országgyűlés | a nép közvetlenül | a bíróság
+q: Ki nevezi ki a minisztereket? | a köztársasági elnök | a házelnök | a miniszterelnök egyedül
+q: Kinek felelős a Kormány? | az Országgyűlésnek | az Alkotmánybíróságnak | a rendőrségnek
+
+# 63 | 7a | King Matthias and the Turkish period
+o: Mátyás kora és a török idők Magyarországon
+g: Two halves. Matthias: army, library, Renaissance. Turks: 1526, 1541, three parts, 1686.
+w: igazságos = just, fair
+w: hadsereg = army
+w: könyvtár = library
+w: udvar = court (royal)
+w: csata = battle
+w: vereség = defeat
+w: vár = castle, fortress
+w: három részre szakadt = split into three parts
+s: Hunyadi Mátyás 1458-tól 1490-ig volt Magyarország királya. = Matthias Hunyadi was king of Hungary from 1458 to 1490.
+s: A nép igazságos királynak tartotta. = The people considered him a just king.
+s: Erős zsoldos hadserege volt, a fekete sereg. = He had a strong mercenary army, the Black Army.
+s: Budán és Visegrádon szép reneszánsz palotái voltak. = He had beautiful Renaissance palaces in Buda and Visegrád.
+s: Híres könyvtára a Corvina volt. = His famous library was the Corvina.
+s: 1526-ban a mohácsi csatában a török sereg legyőzte a magyarokat. = In 1526, in the Battle of Mohács, the Turkish army defeated the Hungarians.
+s: 1541-ben a törökök elfoglalták Budát, és az ország három részre szakadt. = In 1541 the Turks captured Buda and the country split into three parts.
+s: A részek: a királyi Magyarország, a török hódoltság és az Erdélyi Fejedelemség. = The parts: Royal Hungary, the Turkish occupied territory and the Principality of Transylvania.
+s: 1552-ben Dobó István megvédte Eger várát. = In 1552 István Dobó defended the castle of Eger.
+s: 1686-ban felszabadult Buda, és a török uralom a 17. század végén véget ért. = In 1686 Buda was liberated and Turkish rule ended at the end of the 17th century.
+q: Mikor volt a mohácsi csata? | 1526 | 1541 | 1686
+q: Ki védte meg Eger várát? | Dobó István | Hunyadi Mátyás | Zrínyi Miklós
+q: Mi volt a Corvina? | könyvtár | vár | hadsereg
+
+# 64 | 7b | Decrees of the Government, ministers and local governments
+o: A Kormány és tagjainak jogalkotása, az önkormányzati jogalkotás
+g: Three levels of decree, and the rule that lower rules cannot contradict higher ones.
+w: rendelet = decree
+w: felhatalmazás = authorisation
+w: ellentétes = contrary
+w: hatáskör = competence, powers
+w: település = settlement (town, village)
+w: képviselő-testület = representative body, council
+w: lakos = resident
+w: helyi adó = local tax
+s: Nemcsak az Országgyűlés, hanem a Kormány is alkot jogszabályokat. = Not only the National Assembly but the Government also makes legal rules.
+s: A Kormány jogszabálya a kormányrendelet. = The legal rule of the Government is the government decree.
+s: A miniszterelnök és a miniszterek is adhatnak ki rendeletet. = The Prime Minister and the ministers may also issue decrees.
+s: A miniszter törvény vagy kormányrendelet felhatalmazása alapján alkot rendeletet. = A minister makes decrees on the basis of authorisation by a law or a government decree.
+s: A kormányrendelet nem lehet ellentétes a törvénnyel. = A government decree may not be contrary to a law.
+s: A miniszteri rendelet nem lehet ellentétes a törvénnyel és a kormányrendelettel. = A ministerial decree may not be contrary to a law or a government decree.
+s: A helyi önkormányzat önkormányzati rendeletet alkot. = The local government makes local government decrees.
+s: Ezt a képviselő-testület fogadja el. = This is passed by the representative body.
+s: Az önkormányzati rendelet csak az adott településen érvényes. = The local decree is valid only in the given municipality.
+s: Például a helyi adókról vagy a parkolásról szólhat. = It may be, for example, about local taxes or parking.
+q: Mi a Kormány jogszabálya? | kormányrendelet | törvény | határozat
+q: Hol érvényes az önkormányzati rendelet? | az adott településen | az egész országban | az EU-ban
+q: Ki fogadja el az önkormányzati rendeletet? | a képviselő-testület | a miniszter | az Országgyűlés
+
+# 65 | 8a | Habsburg rule and 1848-49
+o: A Habsburg-uralom és az 1848-49. évi forradalom és szabadságharc
+g: Rákóczi, the Reform Era, then 1848-49 in date order.
+w: uralom = rule
+w: reformkor = Reform Era
+w: követelés = demand
+w: sajtó = the press
+w: felelős kormány = responsible government
+w: orosz = Russian
+w: vértanú = martyr
+w: fegyverletétel = surrender
+s: A török idők után a Habsburgok uralkodtak Magyarországon. = After the Turkish period the Habsburgs ruled in Hungary.
+s: 1703 és 1711 között II. Rákóczi Ferenc szabadságharcot vezetett ellenük. = Between 1703 and 1711 Ferenc Rákóczi II led a war of independence against them.
+s: A reformkor két nagy alakja Széchenyi István és Kossuth Lajos volt. = The two great figures of the Reform Era were István Széchenyi and Lajos Kossuth.
+s: 1848. március 15-én Pesten kitört a forradalom. = On 15 March 1848 the revolution broke out in Pest.
+s: Petőfi Sándor elszavalta a Nemzeti dalt, és kinyomtatták a 12 pontot. = Sándor Petőfi recited the National Song and the 12 points were printed.
+s: A 12 pont sajtószabadságot és felelős kormányt követelt. = The 12 points demanded freedom of the press and a responsible government.
+s: Az első magyar miniszterelnök Batthyány Lajos lett. = Lajos Batthyány became the first Hungarian Prime Minister.
+s: A Habsburgok megtámadták az országot, és kezdődött a szabadságharc. = The Habsburgs attacked the country and the war of independence began.
+s: Az orosz cár segített az osztrákoknak, és 1849 augusztusában Világosnál a magyarok letették a fegyvert. = The Russian tsar helped the Austrians and in August 1849 the Hungarians laid down their arms at Világos.
+s: 1849. október 6-án Aradon kivégeztek 13 magyar tábornokot. = On 6 October 1849 thirteen Hungarian generals were executed in Arad.
+q: Ki volt az első felelős miniszterelnök? | Batthyány Lajos | Kossuth Lajos | Deák Ferenc
+q: Mi történt 1849. október 6-án? | kivégezték az aradi vértanúkat | kitört a forradalom | kiegyezés volt
+q: Ki írta a Nemzeti dalt? | Petőfi Sándor | Kölcsey Ferenc | Arany János
+
+# 66 | 8b | The President of the Republic
+o: A köztársasági elnök (megbízatásának keletkezése és megszűnése, a köztársasági elnök hatáskörei)
+g: Who can be president, who elects, how it ends, then five powers.
+n: András Baka was elected in August 2026. The 17th amendment set special rules for the present term ("until the new constitution, at most five years"). Check this before the exam.
+w: államfő = head of state
+w: nemzet egysége = unity of the nation
+w: őrködik = watches over
+w: jelölt = candidate
+w: újraválasztható = can be re-elected
+w: képvisel = represents
+w: kitüntetés = award, decoration
+w: kegyelem = pardon
+s: A köztársasági elnök Magyarország államfője. = The President of the Republic is Hungary's head of state.
+s: Kifejezi a nemzet egységét, és őrködik az állam demokratikus működése felett. = He expresses the unity of the nation and watches over the democratic working of the state.
+s: Az Országgyűlés választja titkos szavazással, öt évre. = He is elected by the National Assembly by secret ballot for five years.
+s: Az lehet elnök, aki magyar állampolgár és betöltötte a 35. életévét. = Anyone who is a Hungarian citizen and has reached the age of 35 may be president.
+s: Legfeljebb egyszer választható újra. = He can be re-elected at most once.
+s: 2026 augusztusában Baka Andrást választották meg. = In August 2026 András Baka was elected.
+s: Az elnök képviseli Magyarországot, és aláírja a törvényeket. = The president represents Hungary and signs the laws.
+s: Kitűzi a választásokat, és kinevezi a bírákat. = He sets the date of elections and appoints the judges.
+s: Kegyelmet adhat, és dönt az állampolgárság megszerzéséről. = He may grant pardon and decides on the acquisition of citizenship.
+s: A megbízatása megszűnik, ha lejár az ideje, ha lemond vagy ha meghal. = His mandate ends if his time expires, if he resigns or if he dies.
+q: Hány évre választják a köztársasági elnököt? | öt | négy | hat
+q: Hány éves kortól lehet valaki elnök? | 35 | 18 | 50
+q: Ki választja az elnököt? | az Országgyűlés | a nép közvetlenül | a Kormány
+
+# 67 | 9a | From the Compromise to the First World War
+o: A kiegyezéstől az első világháborúig
+g: 1867, who made it, how the double state worked, then the golden age of building: 1873 and 1896.
+w: kiegyezés = the Compromise
+w: monarchia = monarchy
+w: külügy = foreign affairs
+w: hadügy = military affairs
+w: pénzügy = finance
+w: fejlődés = development
+w: földalatti = underground railway
+w: vasút = railway
+s: 1867-ben Magyarország kiegyezett Ausztriával. = In 1867 Hungary made a compromise with Austria.
+s: A kiegyezés legfontosabb alakja Deák Ferenc volt. = The most important figure of the Compromise was Ferenc Deák.
+s: Létrejött az Osztrák–Magyar Monarchia, uralkodója Ferenc József volt. = The Austro-Hungarian Monarchy came into being, its ruler was Franz Joseph.
+s: Közös volt a külügy, a hadügy és az ezekhez tartozó pénzügy. = Foreign affairs, military affairs and the related finances were shared.
+s: A miniszterelnök Andrássy Gyula lett. = Gyula Andrássy became the Prime Minister.
+s: Ezután gyorsan fejlődött a gazdaság, sok vasút és gyár épült. = After this the economy developed quickly, many railways and factories were built.
+s: 1873-ban Pest, Buda és Óbuda egyesült, és létrejött Budapest. = In 1873 Pest, Buda and Óbuda were united and Budapest came into being.
+s: 1896-ban ünnepelték a honfoglalás ezredik évfordulóját, a millenniumot. = In 1896 the thousandth anniversary of the conquest, the Millennium, was celebrated.
+s: Ekkor nyílt meg a földalatti, és ekkor kezdték építeni a Hősök terét. = This is when the underground opened and when the building of Heroes' Square began.
+s: Sok szegény ember Amerikába vándorolt ki. = Many poor people emigrated to America.
+q: Mikor volt a kiegyezés? | 1867 | 1848 | 1873
+q: Melyik három város egyesült 1873-ban? | Pest, Buda és Óbuda | Pest, Eger és Pécs | Buda, Győr és Szeged
+q: Mit ünnepeltek 1896-ban? | a millenniumot | a kiegyezést | a győzelmet
+
+# 68 | 9b | The Constitutional Court and the Ombudsman
+o: Az Alkotmánybíróság és az alapvető jogok biztosa
+g: Two institutions. For each: what it protects, who elects it, what it can do.
+n: The 2026 amendment changed some rules for Constitutional Court judges, such as an age limit of 70. Length of the judges' term is left out here on purpose: check the newest textbook.
+w: Alkotmánybíróság = Constitutional Court
+w: védelem = protection
+w: megsemmisít = annuls
+w: megvizsgál = examines
+w: panasz = complaint
+w: biztos = commissioner; sure
+w: alapvető jogok = fundamental rights
+w: sérelem = violation, harm
+s: Az Alkotmánybíróság az Alaptörvény védelmének legfőbb szerve. = The Constitutional Court is the supreme body for the protection of the Fundamental Law.
+s: Tizenöt tagja van, akiket az Országgyűlés választ kétharmados többséggel. = It has fifteen members, elected by the National Assembly with a two-thirds majority.
+s: Megvizsgálja, hogy a jogszabályok összhangban vannak-e az Alaptörvénnyel. = It examines whether legal rules are in line with the Fundamental Law.
+s: Az alaptörvény-ellenes jogszabályt megsemmisíti. = It annuls a legal rule that is contrary to the Fundamental Law.
+s: Az állampolgárok alkotmányjogi panaszt nyújthatnak be. = Citizens may submit a constitutional complaint.
+s: Az Alkotmánybíróság tagjai függetlenek, nem lehetnek tagjai pártnak. = The members of the Constitutional Court are independent and may not be members of a party.
+s: Az alapvető jogok biztosát ombudsmannak is hívják. = The Commissioner for Fundamental Rights is also called the ombudsman.
+s: Az Országgyűlés választja hat évre, kétharmados többséggel. = He is elected by the National Assembly for six years with a two-thirds majority.
+s: Bárki fordulhat hozzá, ha egy hatóság megsértette a jogait. = Anyone may turn to him if an authority has violated their rights.
+s: A biztos kivizsgálja az ügyet, és javaslatot tesz a megoldásra. = The commissioner investigates the case and proposes a solution.
+q: Mit véd az Alkotmánybíróság? | az Alaptörvényt | a határokat | a forintot
+q: Hány évre választják az ombudsmant? | hat | négy | öt
+q: Mit tehet egy állampolgár? | alkotmányjogi panaszt nyújthat be | törvényt semmisíthet meg | bírót nevezhet ki
+
+# 69 | 10a | The First World War and its consequences
+o: Az első világháború és annak következményei
+g: Cause, dates, sides, then the chaos of 1918-19, then Trianon with its numbers.
+w: merénylet = assassination
+w: trónörökös = heir to the throne
+w: szövetséges = ally
+w: katona = soldier
+w: összeomlott = collapsed
+w: békeszerződés = peace treaty
+w: elcsatol = detaches, takes away (territory)
+w: kisebbség = minority
+s: Az első világháború 1914-ben kezdődött és 1918-ban ért véget. = The First World War began in 1914 and ended in 1918.
+s: Az oka a szarajevói merénylet volt, ahol megölték Ferenc Ferdinánd trónörököst. = Its trigger was the Sarajevo assassination, where the heir to the throne Franz Ferdinand was killed.
+s: Az Osztrák–Magyar Monarchia Németország szövetségese volt. = The Austro-Hungarian Monarchy was an ally of Germany.
+s: Sok százezer magyar katona halt meg. = Many hundreds of thousands of Hungarian soldiers died.
+s: 1918-ban a Monarchia elvesztette a háborút és összeomlott. = In 1918 the Monarchy lost the war and collapsed.
+s: 1918 novemberében kikiáltották a köztársaságot, az elnök Károlyi Mihály lett. = In November 1918 the republic was proclaimed, and Mihály Károlyi became its president.
+s: 1919-ben 133 napig Tanácsköztársaság volt, Kun Béla vezetésével. = In 1919 there was a Soviet Republic for 133 days, led by Béla Kun.
+s: 1920-tól Horthy Miklós volt a kormányzó. = From 1920 Miklós Horthy was the regent.
+s: 1920. június 4-én aláírták a trianoni békeszerződést. = On 4 June 1920 the Peace Treaty of Trianon was signed.
+s: Magyarország elvesztette területének kétharmadát, és több mint hárommillió magyar került a határokon kívülre. = Hungary lost two thirds of its territory and more than three million Hungarians found themselves outside the borders.
+q: Mikor írták alá a trianoni békeszerződést? | 1920. június 4. | 1918. november 3. | 1914. július 28.
+q: Mennyi területet vesztett Magyarország? | kétharmadot | egyharmadot | felét
+q: Ki volt a kormányzó 1920-tól? | Horthy Miklós | Károlyi Mihály | Kun Béla
+
+# 70 | 10b | Courts and prosecutors
+o: Az igazságszolgáltatás és az ügyészség
+g: What courts do, the four levels, judges' independence, then the prosecutors.
+n: In 2026 the rules for electing the president of the Kúria changed (now six years, no re-election).
+w: igazságszolgáltatás = administration of justice
+w: bíró = judge
+w: ítélet = judgment, verdict
+w: ügyész = prosecutor
+w: büntető = criminal (law)
+w: polgári = civil (law)
+w: bűncselekmény = crime
+w: vádlott = defendant
+s: Magyarországon az igazságszolgáltatás a bíróságok feladata. = In Hungary the administration of justice is the task of the courts.
+s: A bíróságok büntető, polgári és közigazgatási ügyekben döntenek. = The courts decide in criminal, civil and administrative cases.
+s: Négy szint van: a járásbíróság, a törvényszék, az ítélőtábla és a Kúria. = There are four levels: the district court, the regional court, the court of appeal and the Kúria.
+s: A legfőbb bírósági szerv a Kúria, amely Budapesten működik. = The supreme court body is the Kúria, which works in Budapest.
+s: A bírák függetlenek, és csak a törvénynek vannak alárendelve. = Judges are independent and are subject only to the law.
+s: A bírákat a köztársasági elnök nevezi ki, és nem lehetnek párttagok. = Judges are appointed by the President, and they may not be party members.
+s: Mindenki ártatlan, amíg a bíróság jogerősen el nem ítéli. = Everyone is innocent until the court convicts them with final effect.
+s: Az ügyészség független szervezet. = The prosecution service is an independent organisation.
+s: Az ügyész a közvádló, ő képviseli a vádat a bíróságon. = The prosecutor is the public accuser, he represents the charge in court.
+s: Az ügyészséget a legfőbb ügyész vezeti, akit az Országgyűlés választ. = The prosecution service is led by the Prosecutor General, who is elected by the National Assembly.
+q: Melyik a legfőbb bírósági szerv? | a Kúria | a törvényszék | az ügyészség
+q: Ki képviseli a vádat? | az ügyész | a bíró | a jegyző
+q: Ki nevezi ki a bírákat? | a köztársasági elnök | a miniszterelnök | a polgármester
+
+# 71 | 11a | The Second World War
+o: A második világháború
+g: Why Hungary joined, the Don, the German occupation, the Holocaust, the end. Use plain and respectful language.
+w: visszaszerez = gets back
+w: hadüzenet = declaration of war
+w: megszállás = occupation
+w: zsidó = Jewish
+w: elhurcol = deports, drags away
+w: tábor = camp
+w: ostrom = siege
+w: nyilas = Arrow Cross (member)
+s: A második világháború 1939-ben kezdődött és 1945-ben ért véget. = The Second World War began in 1939 and ended in 1945.
+s: Magyarország vissza akarta kapni a Trianonban elvesztett területeket. = Hungary wanted to get back the territories lost at Trianon.
+s: Ezért Németország szövetségese lett, és 1941-ben belépett a háborúba. = Therefore it became an ally of Germany and entered the war in 1941.
+s: 1943 januárjában a Don folyónál a magyar hadsereg súlyos vereséget szenvedett. = In January 1943 the Hungarian army suffered a heavy defeat at the river Don.
+s: 1944. március 19-én a németek megszállták Magyarországot. = On 19 March 1944 the Germans occupied Hungary.
+s: 1944-ben több mint 430 000 magyar zsidót vittek haláltáborokba, főleg Auschwitzba. = In 1944 more than 430,000 Hungarian Jews were taken to death camps, mainly to Auschwitz.
+s: Horthy 1944 októberében ki akart lépni a háborúból, de nem sikerült. = In October 1944 Horthy wanted to leave the war but did not succeed.
+s: Ezután a nyilasok vették át a hatalmat Szálasi Ferenc vezetésével. = After this the Arrow Cross took power, led by Ferenc Szálasi.
+s: Budapest ostroma 1945 februárjában ért véget, a város romokban volt. = The siege of Budapest ended in February 1945, the city was in ruins.
+s: A szovjet csapatok elfoglalták az országot, és sokáig itt maradtak. = The Soviet troops occupied the country and stayed here for a long time.
+q: Mikor szállták meg a németek Magyarországot? | 1944. március 19. | 1941. június 26. | 1945. április 4.
+q: Hol volt nagy vereség 1943-ban? | a Donnál | Mohácsnál | Világosnál
+q: Ki vezette a nyilasokat? | Szálasi Ferenc | Horthy Miklós | Rákosi Mátyás
+
+# 72 | 11b | State Audit Office, National Bank, Budget Council
+o: Az Állami Számvevőszék, a Magyar Nemzeti Bank, a Költségvetési Tanács
+g: Three institutions that watch over public money. Two or three sentences each.
+w: számvevőszék = audit office
+w: közpénz = public money
+w: jegybank = central bank
+w: infláció = inflation
+w: kibocsát = issues
+w: államadósság = state debt
+w: hozzájárulás = consent; contribution
+w: tanács = council
+s: Mindhárom szerv az állam pénzügyeivel foglalkozik. = All three bodies deal with the finances of the state.
+s: Az Állami Számvevőszék az Országgyűlés pénzügyi ellenőrző szerve. = The State Audit Office is the financial supervisory body of the National Assembly.
+s: Ellenőrzi, hogyan költik el a közpénzt. = It checks how public money is spent.
+s: Elnökét az Országgyűlés választja 12 évre. = Its president is elected by the National Assembly for 12 years.
+s: A Magyar Nemzeti Bank Magyarország központi bankja. = The Hungarian National Bank is the central bank of Hungary.
+s: Csak ez a bank bocsáthat ki forintot. = Only this bank may issue forints.
+s: Legfontosabb célja az árak stabilitása. = Its most important aim is the stability of prices.
+s: Elnökét a köztársasági elnök nevezi ki hat évre. = Its president is appointed by the President of the Republic for six years.
+s: A Költségvetési Tanács háromtagú szerv, amely a költségvetést vizsgálja. = The Budget Council is a three-member body which examines the budget.
+s: Tagja a Tanács elnöke, a Magyar Nemzeti Bank elnöke és az Állami Számvevőszék elnöke. = Its members are the head of the Council, the president of the National Bank and the president of the State Audit Office.
+q: Ki bocsáthat ki forintot? | a Magyar Nemzeti Bank | a Kormány | a Költségvetési Tanács
+q: Mit ellenőriz az Állami Számvevőszék? | a közpénzeket | a választásokat | a bírákat
+q: Hány tagja van a Költségvetési Tanácsnak? | három | tizenöt | hét
+
+# 73 | 12a | The Rákosi era and the 1956 revolution
+o: A Rákosi-rendszer és az 1956. évi forradalom és szabadságharc
+g: First the dictatorship (secret police, fear), then 1956 day by day.
+w: diktatúra = dictatorship
+w: államosít = nationalises
+w: félelem = fear
+w: börtön = prison
+w: tüntetés = demonstration
+w: szobor = statue
+w: szovjet = Soviet
+w: elmenekült = fled
+s: A háború után Magyarország szovjet befolyás alá került. = After the war Hungary came under Soviet influence.
+s: 1949-től Rákosi Mátyás kommunista diktatúrát vezetett. = From 1949 Mátyás Rákosi led a communist dictatorship.
+s: Államosították a gyárakat, és a parasztokat szövetkezetbe kényszerítették. = Factories were nationalised and peasants were forced into cooperatives.
+s: A titkos rendőrség, az ÁVH sok ártatlan embert börtönbe zárt. = The secret police, the ÁVH, put many innocent people in prison.
+s: 1956. október 23-án Budapesten a diákok tüntetést szerveztek. = On 23 October 1956 students organised a demonstration in Budapest.
+s: Szabadságot, független országot és a szovjet csapatok kivonását követelték. = They demanded freedom, an independent country and the withdrawal of the Soviet troops.
+s: A tömeg ledöntötte Sztálin szobrát, és harcok kezdődtek. = The crowd pulled down Stalin's statue and fighting began.
+s: Nagy Imre lett a miniszterelnök. = Imre Nagy became Prime Minister.
+s: November 4-én a szovjet hadsereg leverte a forradalmat. = On 4 November the Soviet army crushed the revolution.
+s: Körülbelül 200 000 ember külföldre menekült, Nagy Imrét pedig 1958-ban kivégezték. = About 200,000 people fled abroad, and Imre Nagy was executed in 1958.
+q: Mikor kezdődött a forradalom? | 1956. október 23. | 1956. november 4. | 1848. március 15.
+q: Ki volt a forradalom miniszterelnöke? | Nagy Imre | Kádár János | Rákosi Mátyás
+q: Mi volt az ÁVH? | titkos rendőrség | párt | újság
+
+# 74 | 12b | Defence forces, police, security services
+o: A Magyar Honvédség, a rendőrség és a nemzetbiztonsági szolgálatok
+g: Three bodies, each with its main task.
+w: honvédség = defence forces
+w: önkéntes = voluntary
+w: véd = defends
+w: közrend = public order
+w: közbiztonság = public safety
+w: bűnmegelőzés = crime prevention
+w: szolgálat = service
+w: felderít = uncovers, detects
+s: Magyarország fegyveres ereje a Magyar Honvédség. = The armed force of Hungary is the Hungarian Defence Forces.
+s: Legfontosabb feladata az ország függetlenségének és határainak védelme. = Its most important task is the defence of the country's independence and borders.
+s: A honvédség főparancsnoka a köztársasági elnök. = The commander-in-chief of the defence forces is the President of the Republic.
+s: A hadsereg önkéntes katonákból áll, békeidőben nincs kötelező katonai szolgálat. = The army consists of volunteer soldiers, there is no compulsory military service in peacetime.
+s: A honvédség segít természeti katasztrófák, például árvíz idején is. = The defence forces also help during natural disasters, for example floods.
+s: A rendőrség védi a közrendet és a közbiztonságot. = The police protect public order and public safety.
+s: Megelőzi és felderíti a bűncselekményeket, és ellenőrzi az államhatárt. = They prevent and detect crimes and control the state border.
+s: Vészhelyzetben a 112-es számot kell hívni. = In an emergency you have to call the number 112.
+s: A nemzetbiztonsági szolgálatok titkosan gyűjtenek információt az ország védelmére. = The national security services secretly collect information for the protection of the country.
+s: Ilyen szolgálat például az Alkotmányvédelmi Hivatal és az Információs Hivatal. = Such services are, for example, the Constitution Protection Office and the Information Office.
+q: Ki a honvédség főparancsnoka? | a köztársasági elnök | a miniszterelnök | a házelnök
+q: Ki védi a közrendet? | a rendőrség | a Számvevőszék | az ombudsman
+q: Mi a segélyhívó szám? | 112 | 100 | 199
+
+# 75 | 13a | The Kádár era and the change of system
+o: A Kádár-rendszer és az 1990. évi rendszerváltás
+g: Punishment first, then the softer years, then 1989 and 1990.
+w: megtorlás = reprisal
+w: életszínvonal = standard of living
+w: puha diktatúra = soft dictatorship
+w: rendszerváltás = change of system
+w: ellenzék = opposition
+w: tárgyalás = negotiation
+w: kikiált = proclaims
+w: kivonul = withdraws, marches out
+s: 1956 után Kádár János vezette az országot több mint harminc évig. = After 1956 János Kádár led the country for more than thirty years.
+s: Az első években kemény megtorlás volt, sok embert kivégeztek. = In the first years there was hard reprisal, many people were executed.
+s: Később az élet könnyebb lett, ezért „puha diktatúrának” hívjuk. = Later life became easier, so we call it a "soft dictatorship".
+s: 1968-ban gazdasági reform kezdődött, és nőtt az életszínvonal. = In 1968 an economic reform began and the standard of living rose.
+s: De csak egy párt volt, és nem voltak szabad választások. = But there was only one party and there were no free elections.
+s: 1989-ben a hatalom és az ellenzék tárgyalt a demokráciáról. = In 1989 those in power and the opposition negotiated about democracy.
+s: 1989. június 16-án újratemették Nagy Imrét. = On 16 June 1989 Imre Nagy was reburied.
+s: 1989. október 23-án kikiáltották a Magyar Köztársaságot. = On 23 October 1989 the Republic of Hungary was proclaimed.
+s: 1990 tavaszán szabad választások voltak, a miniszterelnök Antall József lett. = In spring 1990 there were free elections and József Antall became Prime Minister.
+s: Göncz Árpád lett a köztársasági elnök, és 1991-ben kivonultak a szovjet csapatok. = Árpád Göncz became President and in 1991 the Soviet troops withdrew.
+q: Ki volt az első szabadon választott miniszterelnök 1990-ben? | Antall József | Göncz Árpád | Kádár János
+q: Mikor kiáltották ki a köztársaságot? | 1989. október 23. | 1990. május 2. | 1956. október 23.
+q: Mikor vonultak ki a szovjet csapatok? | 1991 | 1989 | 1956
+
+# 76 | 13b | Parties, trade unions, interest groups
+o: Pártok, szakszervezetek és más érdekképviseleti szervek
+g: Freedom to form them, what a party does, what a union does, and one other type.
+w: párt = party
+w: szakszervezet = trade union
+w: érdek = interest
+w: érdekképviselet = representation of interests
+w: munkavállaló = employee
+w: munkáltató = employer
+w: sztrájk = strike
+w: egyesülés = association
+s: Magyarországon mindenkinek joga van szervezeteket létrehozni és azokhoz csatlakozni. = In Hungary everyone has the right to set up organisations and to join them.
+s: A pártok szabadon alakulhatnak és működhetnek. = Parties may be formed and may operate freely.
+s: A pártok részt vesznek a nép akaratának kialakításában. = Parties take part in forming the will of the people.
+s: Jelölteket állítanak a választásokon, és programot készítenek. = They put up candidates in elections and prepare programmes.
+s: A pártok közhatalmat közvetlenül nem gyakorolhatnak. = Parties may not exercise public power directly.
+s: A 2026-ban választott Országgyűlésben van például a Tisza Párt, a Fidesz, a KDNP és a Mi Hazánk. = In the National Assembly elected in 2026 there are, for example, the Tisza Party, Fidesz, KDNP and Mi Hazánk.
+s: A szakszervezetek a munkavállalók érdekeit védik. = Trade unions protect the interests of employees.
+s: Tárgyalnak a munkáltatókkal a bérekről és a munkafeltételekről. = They negotiate with employers about wages and working conditions.
+s: Szükség esetén sztrájkot szervezhetnek. = If necessary they may organise a strike.
+s: Más érdekképviselet például a kereskedelmi és iparkamara vagy az orvosi kamara. = Other interest representation bodies are, for example, the chamber of commerce and industry or the medical chamber.
+q: Kit véd a szakszervezet? | a munkavállalókat | a munkáltatókat | a képviselőket
+q: Mit nem tehet egy párt? | közhatalmat közvetlenül gyakorolni | jelöltet állítani | programot írni
+q: Mi a sztrájk? | a munka közös megállítása | egy párt programja | egy adó
+
+# 77 | 14a | Hungarian art
+o: A magyar művészet képviselői
+g: Two or three painters with one famous work each, then architects, then one sculptor.
+w: festő = painter
+w: festmény = painting
+w: szobrász = sculptor
+w: építész = architect
+w: épület = building
+w: tervezte = designed it
+w: kép = picture
+w: kiállítás = exhibition
+s: A magyar művészetnek sok híres képviselője van. = Hungarian art has many famous representatives.
+s: Munkácsy Mihály a 19. század leghíresebb magyar festője. = Mihály Munkácsy is the most famous Hungarian painter of the 19th century.
+s: Híres művei a Krisztus Pilátus előtt, a Golgota és az Ecce Homo. = His famous works are Christ before Pilate, Golgotha and Ecce Homo.
+s: Szinyei Merse Pál leghíresebb képe a Majális. = The most famous picture by Pál Szinyei Merse is the Picnic in May.
+s: Csontváry Kosztka Tivadar festette a Magányos cédrust. = Tivadar Csontváry Kosztka painted the Lonely Cedar.
+s: Az Országházat Steindl Imre tervezte. = The Parliament building was designed by Imre Steindl.
+s: A budapesti Operaházat Ybl Miklós tervezte. = The Budapest Opera House was designed by Miklós Ybl.
+s: Lechner Ödön a magyar szecesszió nagy építésze volt. = Ödön Lechner was the great architect of Hungarian Art Nouveau.
+s: Stróbl Alajos híres szobrász volt, ő készítette Arany János szobrát. = Alajos Stróbl was a famous sculptor, he made the statue of János Arany.
+s: A képeket a Magyar Nemzeti Galériában lehet megnézni. = The pictures can be seen in the Hungarian National Gallery.
+q: Ki festette a Majálist? | Szinyei Merse Pál | Munkácsy Mihály | Csontváry
+q: Ki tervezte az Országházat? | Steindl Imre | Ybl Miklós | Lechner Ödön
+q: Ki volt szobrász? | Stróbl Alajos | Ybl Miklós | Munkácsy Mihály
+
+# 78 | 14b | Local governments
+o: A helyi önkormányzatok
+g: What they are for, who leads them, five everyday tasks.
+w: önkormányzat = local government
+w: polgármester = mayor
+w: jegyző = notary, chief clerk
+w: közügy = public matter
+w: óvoda = kindergarten
+w: közvilágítás = street lighting
+w: szemét = rubbish
+w: vagyon = property, assets
+s: A helyi önkormányzatok a helyi közügyeket intézik. = Local governments manage local public affairs.
+s: Két szintje van: a települési és a megyei önkormányzat. = It has two levels: the municipal and the county local government.
+s: A települési önkormányzat vezető szerve a képviselő-testület. = The leading body of the municipal government is the representative body.
+s: A képviselőket és a polgármestert a helyi lakosok választják öt évre. = The representatives and the mayor are elected by the local residents for five years.
+s: A polgármester vezeti a képviselő-testületet. = The mayor leads the representative body.
+s: A hivatalt a jegyző vezeti. = The office is led by the notary.
+s: Az önkormányzat feladata például az óvoda, a helyi utak és a közvilágítás. = The tasks of the local government are, for example, kindergartens, local roads and street lighting.
+s: Rendeletet alkothat, és helyi adót vethet ki. = It may make decrees and levy local taxes.
+s: Saját vagyona és költségvetése van. = It has its own property and budget.
+s: A főváros önkormányzatát a főpolgármester vezeti. = The local government of the capital is led by the Lord Mayor.
+q: Hány évre választják a polgármestert? | öt | négy | hat
+q: Ki vezeti a hivatalt? | a jegyző | az ügyész | a miniszter
+q: Melyik önkormányzati feladat? | a közvilágítás | a honvédelem | a pénzkibocsátás
+
+# 79 | 15a | Hungarian music and science
+o: A magyar zene és tudomány képviselői
+g: Four musicians, five scientists, one sentence each. The names and their "one thing" are what matters.
+w: zeneszerző = composer
+w: zongora = piano
+w: népdal = folk song
+w: módszer = method
+w: tudós = scientist, scholar
+w: felfedezte = discovered it
+w: feltaláló = inventor
+w: Nobel-díj = Nobel Prize
+s: Liszt Ferenc világhírű zeneszerző és zongoraművész volt. = Ferenc Liszt was a world-famous composer and pianist.
+s: Erkel Ferenc írta a Himnusz zenéjét és a Bánk bán című operát. = Ferenc Erkel wrote the music of the anthem and the opera Bánk bán.
+s: Bartók Béla és Kodály Zoltán magyar népdalokat gyűjtött. = Béla Bartók and Zoltán Kodály collected Hungarian folk songs.
+s: A Kodály-módszer ma is híres a zenetanításban. = The Kodály method is still famous today in music teaching.
+s: Semmelweis Ignácot az anyák megmentőjének hívják. = Ignác Semmelweis is called the saviour of mothers.
+s: Szent-Györgyi Albert a C-vitamin kutatásáért is Nobel-díjat kapott 1937-ben. = Albert Szent-Györgyi received the Nobel Prize in 1937, partly for his research on vitamin C.
+s: Neumann János fontos szerepet játszott a számítógép fejlődésében. = John von Neumann played an important role in the development of the computer.
+s: Rubik Ernő találta fel a Rubik-kockát. = Ernő Rubik invented the Rubik's Cube.
+s: Karikó Katalin 2023-ban kapott orvosi Nobel-díjat. = Katalin Karikó received the Nobel Prize in Medicine in 2023.
+s: Ugyanabban az évben Krausz Ferenc fizikai Nobel-díjat kapott. = In the same year Ferenc Krausz received the Nobel Prize in Physics.
+q: Ki gyűjtött népdalokat Bartókkal együtt? | Kodály Zoltán | Liszt Ferenc | Erkel Ferenc
+q: Kit hívnak az anyák megmentőjének? | Semmelweis Ignácot | Neumann Jánost | Rubik Ernőt
+q: Mikor kapott Nobel-díjat Karikó Katalin? | 2023 | 1937 | 2002
+
+# 80 | 15b | Public administration
+o: A közigazgatás szervezeti felépítése, a közigazgatási eljárás
+g: Structure from top to bottom, then the path of one case: request, examination, decision, remedy. You know this from your own office visits.
+n: In 2026 the heads of the government offices got back the title "kormánymegbízott" (from 2023 they were called "főispán").
+w: közigazgatás = public administration
+w: központi = central
+w: járás = district
+w: hatóság = authority
+w: eljárás = procedure
+w: ügyfél = client
+w: határozat = official decision
+w: jogorvoslat = legal remedy, appeal
+s: A közigazgatás végrehajtja a törvényeket, és intézi az állampolgárok ügyeit. = Public administration carries out the laws and handles the citizens' cases.
+s: A központi szinten a Kormány és a minisztériumok működnek. = At the central level the Government and the ministries work.
+s: Területi szinten a fővárosi és megyei kormányhivatalok dolgoznak. = At the territorial level the capital and county government offices work.
+s: A kormányhivatalt a kormánymegbízott vezeti. = The government office is headed by the government commissioner.
+s: A kormányhivatalokhoz tartoznak a járási hivatalok és a kormányablakok. = The district offices and the government windows belong to the government offices.
+s: Helyi szinten az önkormányzat hivatala intézi az ügyeket. = At local level the office of the local government handles cases.
+s: Az eljárás kérelemre vagy hivatalból indul. = The procedure starts on request or ex officio.
+s: A hatóság megvizsgálja az ügyet, és határozatot hoz. = The authority examines the case and makes a decision.
+s: Az ügyfélnek joga van megismerni az iratokat és nyilatkozni. = The client has the right to see the documents and to make a statement.
+s: Ha nem ért egyet a határozattal, jogorvoslatot kérhet, például bírósághoz fordulhat. = If he disagrees with the decision, he may ask for a legal remedy, for example he may turn to a court.
+q: Hol intézheti az ember például a személyi igazolványát? | a kormányablakban | a Kúrián | az Országgyűlésben
+q: Hogyan indul az eljárás? | kérelemre vagy hivatalból | csak bíróságon | népszavazással
+q: Mit hoz a hatóság az eljárás végén? | határozatot | törvényt | ítéletet
+
+# 81 | 16a | Ancient poetry and early medieval literature
+o: A magyar ősköltészet (szájhagyomány, regék, mondák) és a korai középkor irodalma (kódexek, legendák és az első magyar nyelvű művek)
+g: Oral tradition first (stag, eagle dream), then written: codex, legend, and the first texts in Hungarian.
+w: szájhagyomány = oral tradition
+w: monda = legend, saga
+w: csodaszarvas = miraculous stag
+w: álom = dream
+w: kódex = codex, handwritten book
+w: szerzetes = monk
+w: latin nyelvű = in Latin
+w: vers = poem
+s: Az ősköltészet művei szájhagyomány útján terjedtek. = The works of ancient poetry spread through oral tradition.
+s: Ez azt jelenti, hogy az emberek elmesélték, nem leírták a történeteket. = This means that people told the stories and did not write them down.
+s: A csodaszarvas mondája szerint Hunor és Magor egy szarvast követett. = According to the legend of the miraculous stag, Hunor and Magor followed a stag.
+s: Hunortól a hunok, Magortól a magyarok származnak. = The Huns descend from Hunor and the Hungarians from Magor.
+s: Emese álma Álmos vezér születéséről szól. = Emese's dream is about the birth of the chieftain Álmos.
+s: A középkorban a szerzetesek kézzel írták a kódexeket, főleg latinul. = In the Middle Ages monks wrote codices by hand, mainly in Latin.
+s: A legendák szentek életéről szólnak, például Szent István királyról. = Legends are about the lives of saints, for example King Saint Stephen.
+s: A tihanyi apátság alapítólevele 1055-ből való, és magyar szavak is vannak benne. = The founding charter of Tihany Abbey is from 1055 and there are Hungarian words in it too.
+s: Az első összefüggő magyar nyelvű szöveg a Halotti beszéd, a 12. század végéről. = The first continuous text in Hungarian is the Funeral Sermon from the end of the 12th century.
+s: Az első magyar nyelvű vers az Ómagyar Mária-siralom. = The first poem in Hungarian is the Old Hungarian Lament of Mary.
+q: Mi az első összefüggő magyar szöveg? | a Halotti beszéd | a Himnusz | a Szózat
+q: Kiktől származnak a monda szerint a magyarok? | Magortól | Hunortól | Attilától
+q: Ki írta a kódexeket? | szerzetesek | katonák | királyok
+
+# 82 | 16b | Human rights
+o: Az emberi jogok
+g: Define them, say where they come from (two documents with years), give examples, say who protects them.
+w: emberi jogok = human rights
+w: veleszületett = inborn
+w: elidegeníthetetlen = inalienable
+w: egyenlőség = equality
+w: nyilatkozat = declaration
+w: egyezmény = convention
+w: tilalma = prohibition of
+w: kínzás = torture
+s: Az emberi jogok minden embert megilletnek, mert ember. = Human rights belong to every person because they are human.
+s: Ezek a jogok velünk születnek, és nem lehet őket elvenni. = These rights are born with us and cannot be taken away.
+s: Nem számít a bőrszín, a nem, a vallás vagy a származás. = Skin colour, sex, religion or origin do not matter.
+s: Az ENSZ 1948-ban fogadta el az Emberi Jogok Egyetemes Nyilatkozatát. = The UN adopted the Universal Declaration of Human Rights in 1948.
+s: Európában 1950-ben írták alá az Emberi Jogok Európai Egyezményét. = In Europe the European Convention on Human Rights was signed in 1950.
+s: A legfontosabb emberi jog az élethez és az emberi méltósághoz való jog. = The most important human right is the right to life and human dignity.
+s: Fontos még a szabadság, a véleménynyilvánítás és a vallás szabadsága. = Freedom, freedom of expression and of religion are also important.
+s: Tilos a kínzás és a rabszolgaság. = Torture and slavery are prohibited.
+s: Magyarországon az Alaptörvény védi az emberi jogokat. = In Hungary the Fundamental Law protects human rights.
+s: Ha valakinek megsértik a jogait, a strasbourgi bírósághoz is fordulhat. = If someone's rights are violated, they may also turn to the court in Strasbourg.
+q: Mikor fogadta el az ENSZ a Nyilatkozatot? | 1948 | 1950 | 1989
+q: Kit illetnek meg az emberi jogok? | minden embert | csak az állampolgárokat | csak a felnőtteket
+q: Hol van az Emberi Jogok Európai Bírósága? | Strasbourgban | Budapesten | New Yorkban
+
+# 83 | 17a | Renaissance, Baroque, Enlightenment literature
+o: A reneszánsz és a barokk irodalom (Janus Pannonius, Balassi Bálint, Zrínyi Miklós), valamint a felvilágosodás és a klasszicizmus Magyarországon (Kazinczy Ferenc, Csokonai Vitéz Mihály)
+g: Five names are given in the question. Two sentences each and you are done.
+w: reneszánsz = Renaissance
+w: költő = poet
+w: püspök = bishop
+w: szerelmes = in love, love (poem)
+w: hősköltemény = epic poem
+w: felvilágosodás = Enlightenment
+w: nyelvújítás = language reform
+w: ész = reason, mind
+s: Janus Pannonius a magyar reneszánsz első nagy költője volt a 15. században. = Janus Pannonius was the first great poet of the Hungarian Renaissance in the 15th century.
+s: Latinul írt, és pécsi püspök volt. = He wrote in Latin and was Bishop of Pécs.
+s: Balassi Bálint az első nagy költő, aki magyar nyelven írt. = Bálint Balassi is the first great poet who wrote in Hungarian.
+s: Szerelmes, vallásos és katonai verseket írt, például az Egy katonaéneket. = He wrote love, religious and military poems, for example A Soldier's Song.
+s: Zrínyi Miklós a barokk kor költője, hadvezér és politikus volt. = Miklós Zrínyi was a poet of the Baroque age, a commander and a politician.
+s: Fő műve a Szigeti veszedelem, amely Szigetvár védelméről szól. = His main work is The Siege of Sziget, which is about the defence of Szigetvár.
+s: A felvilágosodás a 18. században az ész és a tudás fontosságát hirdette. = In the 18th century the Enlightenment proclaimed the importance of reason and knowledge.
+s: Kazinczy Ferenc a nyelvújítás vezetője volt, sok új magyar szó született ekkor. = Ferenc Kazinczy was the leader of the language reform, many new Hungarian words were born at this time.
+s: Csokonai Vitéz Mihály debreceni költő volt. = Mihály Csokonai Vitéz was a poet from Debrecen.
+s: Híres verse A Reményhez, híres műve a Dorottya. = His famous poem is To Hope, his famous work is Dorottya.
+q: Ki volt a nyelvújítás vezetője? | Kazinczy Ferenc | Balassi Bálint | Zrínyi Miklós
+q: Milyen nyelven írt Janus Pannonius? | latinul | magyarul | németül
+q: Miről szól a Szigeti veszedelem? | Szigetvár védelméről | Eger ostromáról | Mátyás királyról
+
+# 84 | 17b | Fundamental rights: four in detail
+o: Az Alaptörvényben biztosított alapvető jogok. Ismertessen közülük négy alapvető jogot bővebben!
+g: The question says four, so count them out loud: első, második, harmadik, negyedik.
+w: alapvető jog = fundamental right
+w: biztosít = ensures, guarantees
+w: élet = life
+w: vélemény = opinion
+w: vallás = religion
+w: gyülekezés = assembly, gathering
+w: művelődés = education, culture
+w: személyes adat = personal data
+s: Az alapvető jogokat az Alaptörvény Szabadság és felelősség című része tartalmazza. = The fundamental rights are contained in the part of the Fundamental Law titled Freedom and Responsibility.
+s: Az állam köteles védeni ezeket a jogokat. = The state is obliged to protect these rights.
+s: Az első az élethez és az emberi méltósághoz való jog. = The first is the right to life and human dignity.
+s: Ezért Magyarországon nincs halálbüntetés. = Therefore there is no death penalty in Hungary.
+s: A második a véleménynyilvánítás szabadsága: mindenki elmondhatja a véleményét. = The second is freedom of expression: everyone may say their opinion.
+s: Ehhez tartozik a sajtó szabadsága is. = Freedom of the press also belongs to this.
+s: A harmadik a vallásszabadság: mindenki szabadon választhat vallást, vagy élhet vallás nélkül. = The third is freedom of religion: everyone may freely choose a religion or live without one.
+s: A negyedik a művelődéshez való jog: az általános iskola ingyenes és kötelező. = The fourth is the right to education: primary school is free and compulsory.
+s: A törvény előtt mindenki egyenlő. = Everyone is equal before the law.
+s: Más alapvető jog például a gyülekezés szabadsága és a személyes adatok védelme. = Other fundamental rights are, for example, freedom of assembly and the protection of personal data.
+q: Van halálbüntetés Magyarországon? | nincs | van | csak háborúban
+q: Az általános iskola... | ingyenes és kötelező | fizetős | nem kötelező
+q: Mihez tartozik a sajtószabadság? | a véleménynyilvánításhoz | a vallásszabadsághoz | a tulajdonhoz
+
+# 85 | 18a | Romanticism
+o: A magyar irodalom a romantika korában (a romantika, mint stílusirányzat; a korszak kiemelkedő írói és költői)
+g: Define the style in two sentences, then five authors with one work each.
+w: romantika = Romanticism
+w: érzelem = emotion
+w: képzelet = imagination
+w: múlt = past
+w: író = writer
+w: regény = novel
+w: dráma = drama, play
+w: mű = work (of art)
+s: A romantika a 19. század első felének fontos stílusirányzata volt. = Romanticism was an important style movement of the first half of the 19th century.
+s: Fontos volt benne az érzelem, a képzelet, a szabadság és a nemzeti múlt. = Emotion, imagination, freedom and the national past were important in it.
+s: Kölcsey Ferenc 1823-ban írta a Himnuszt. = Ferenc Kölcsey wrote the anthem in 1823.
+s: Katona József írta a Bánk bán című drámát. = József Katona wrote the drama Bánk bán.
+s: Vörösmarty Mihály műve a Szózat, a „második himnuszunk”. = Mihály Vörösmarty's work is the Szózat, our "second anthem".
+s: Petőfi Sándor a legismertebb magyar költő. = Sándor Petőfi is the best-known Hungarian poet.
+s: Művei például a János vitéz, a Nemzeti dal és a Szeptember végén. = His works are, for example, John the Valiant, the National Song and At the End of September.
+s: Arany János Petőfi barátja volt, fő műve a Toldi. = János Arany was Petőfi's friend, his main work is Toldi.
+s: Jókai Mór a legnagyobb romantikus regényíró. = Mór Jókai is the greatest Romantic novelist.
+s: Leghíresebb regénye Az arany ember. = His most famous novel is The Man with the Golden Touch.
+q: Ki írta a Szózatot? | Vörösmarty Mihály | Kölcsey Ferenc | Arany János
+q: Ki írta a Toldit? | Arany János | Petőfi Sándor | Jókai Mór
+q: Mi Jókai híres regénye? | Az arany ember | János vitéz | Bánk bán
+
+# 86 | 18b | Fundamental obligations
+o: Az Alaptörvényben szereplő alapvető kötelezettségek
+g: Say that rights and duties belong together, then list five duties with one short explanation each.
+w: köteles = obliged
+w: betart = keeps, obeys (a rule)
+w: adó = tax
+w: közteherviselés = sharing public burdens
+w: honvédelmi = of national defence
+w: gondoskodik = takes care of
+w: taníttat = has (a child) educated
+w: környezet = environment
+s: Az Alaptörvényben nemcsak jogok, hanem kötelezettségek is vannak. = In the Fundamental Law there are not only rights but also obligations.
+s: Mindenki köteles betartani a törvényeket. = Everyone is obliged to obey the laws.
+s: Mindenki köteles hozzájárulni a közös terhekhez, vagyis adót fizet. = Everyone is obliged to contribute to the common burdens, that is, to pay taxes.
+s: Az adóból működnek az iskolák, a kórházak és az utak. = Schools, hospitals and roads are run from taxes.
+s: Minden magyar állampolgár köteles a haza védelmére. = Every Hungarian citizen is obliged to defend the homeland.
+s: A szülők kötelesek gondoskodni a gyermekükről. = Parents are obliged to take care of their child.
+s: Kötelesek a gyermeküket taníttatni is. = They are also obliged to have their child educated.
+s: A nagykorú gyermekek kötelesek segíteni a rászoruló szüleiket. = Adult children are obliged to help their parents in need.
+s: Mindenki köteles óvni a környezetet, és aki kárt okoz, annak helyre kell állítania. = Everyone is obliged to protect the environment, and whoever causes damage must restore it.
+s: A képességei szerint mindenki köteles munkájával segíteni a közösséget. = According to their abilities everyone is obliged to help the community with their work.
+q: Mi a közteherviselés? | adófizetés | katonai szolgálat | tanulás
+q: Kiről kell gondoskodniuk a szülőknek? | a gyermekükről | a szomszédjukról | a polgármesterről
+q: Ki köteles betartani a törvényeket? | mindenki | csak a felnőttek | csak a rendőrök
+
+# 87 | 19a | 20th century literature
+o: A 20. század magyar irodalma
+g: Start with the journal Nyugat, then poets, then novelists, then the Nobel Prizes.
+w: folyóirat = journal, periodical
+w: költészet = poetry
+w: modern = modern
+w: szegénység = poverty
+w: áldozat = victim
+w: történet = story
+w: irodalmi = literary
+w: sorstalanság = fatelessness
+s: A 20. század elején a legfontosabb irodalmi folyóirat a Nyugat volt, amely 1908-ban indult. = At the beginning of the 20th century the most important literary journal was Nyugat, which started in 1908.
+s: Ady Endre a modern magyar költészet nagy alakja volt. = Endre Ady was a great figure of modern Hungarian poetry.
+s: Babits Mihály költő volt, és a Nyugat szerkesztője. = Mihály Babits was a poet and the editor of Nyugat.
+s: Kosztolányi Dezső híres regénye az Édes Anna. = Dezső Kosztolányi's famous novel is Anna Édes.
+s: Móricz Zsigmond a falu életéről és a szegénységről írt. = Zsigmond Móricz wrote about village life and poverty.
+s: Az egyik legismertebb regénye a Légy jó mindhalálig. = One of his best-known novels is Be Faithful Unto Death.
+s: József Attila verse a Mama, Radnóti Miklós verse a Nem tudhatom. = Attila József's poem is Mama, Miklós Radnóti's poem is I Cannot Know.
+s: Radnóti a holokauszt áldozata lett 1944-ben. = Radnóti became a victim of the Holocaust in 1944.
+s: Kertész Imre 2002-ben irodalmi Nobel-díjat kapott, híres regénye a Sorstalanság. = Imre Kertész received the Nobel Prize in Literature in 2002, his famous novel is Fatelessness.
+s: 2025-ben Krasznahorkai László is irodalmi Nobel-díjat kapott. = In 2025 László Krasznahorkai also received the Nobel Prize in Literature.
+q: Mi volt a Nyugat? | irodalmi folyóirat | párt | regény
+q: Ki írta a Sorstalanságot? | Kertész Imre | Móricz Zsigmond | Ady Endre
+q: Ki írta a Mama című verset? | József Attila | Radnóti Miklós | Babits Mihály
+
+# 88 | 19b | What Hungarian citizenship is
+o: A magyar állampolgárság fogalma, keletkezése
+g: Define it as a legal bond, then the main principle (descent), then what rights and duties follow.
+w: jogi kapcsolat = legal bond
+w: leszármazás = descent
+w: keletkezés = coming into being
+w: születéssel = by birth
+w: szülő = parent
+w: kettős állampolgárság = dual citizenship
+w: megfoszt = deprives
+w: jogok és kötelezettségek = rights and obligations
+s: Az állampolgárság jogi kapcsolat az állam és az egyén között. = Citizenship is a legal bond between the state and the individual.
+s: Ebből a kapcsolatból jogok és kötelezettségek származnak. = From this bond rights and obligations arise.
+s: A magyar állampolgár szavazhat, és mindig hazajöhet Magyarországra. = A Hungarian citizen may vote and may always come home to Hungary.
+s: Külföldön a magyar állam védelmét kérheti. = Abroad he may ask for the protection of the Hungarian state.
+s: Kötelezettsége például a haza védelme. = His obligation is, for example, the defence of the homeland.
+s: Az állampolgárságot az 1993. évi LV. törvény szabályozza. = Citizenship is regulated by Act LV of 1993.
+s: A magyar jogban a leszármazás elve a legfontosabb. = In Hungarian law the principle of descent is the most important.
+s: Születésével magyar állampolgár lesz az, akinek az egyik szülője magyar állampolgár. = A person who has a parent who is a Hungarian citizen becomes a Hungarian citizen by birth.
+s: Nem számít, hogy a gyermek hol születik. = It does not matter where the child is born.
+s: Állampolgárságot később is lehet szerezni, például honosítással. = Citizenship can also be acquired later, for example by naturalisation.
+s: A magyar jog elfogadja a kettős állampolgárságot. = Hungarian law accepts dual citizenship.
+q: Mi a magyar állampolgárság fő elve? | a leszármazás | a születési hely | a házasság
+q: Melyik törvény szabályozza? | az 1993. évi LV. törvény | az 1848. évi törvény | a 2004. évi törvény
+q: Lehet valakinek két állampolgársága? | igen | nem | csak gyereknek
+
+# 89 | 20a | Hungarikums and the anthem
+o: Ismertesse a Hungarikumokat! Mondja el a Himnusz első versszakát!
+g: Two tasks. Give a definition and six examples, then recite the first verse by heart. Learn two lines a day, and say it standing up.
+w: hungarikum = Hungarikum, special Hungarian value
+w: különleges = special
+w: érték = value
+w: bor = wine
+w: kolbász = sausage
+w: hímzés = embroidery
+w: porcelán = porcelain
+w: versszak = verse
+s: A hungarikum olyan különleges érték, amely jellemző a magyarokra. = A Hungarikum is a special value that is typical of Hungarians.
+s: Lehet étel, ital, tárgy, hagyomány vagy szellemi alkotás. = It may be a food, a drink, an object, a tradition or an intellectual work.
+s: Híres étel és ital a tokaji aszú, a pálinka, a téliszalámi és a gyulai kolbász. = Famous foods and drinks are Tokaji aszú, pálinka, winter salami and Gyula sausage.
+s: Hungarikum a kalocsai és a matyó népművészet, a halasi csipke és a herendi porcelán. = Hungarikums are Kalocsa and Matyó folk art, Halas lace and Herend porcelain.
+s: Hagyomány a mohácsi busójárás és a táncház. = Traditions are the Busó festivities of Mohács and the dance house.
+s: Isten, áldd meg a magyart = O God, bless the Hungarian (Himnusz, line 1)
+s: Jó kedvvel, bőséggel, = With good cheer and plenty, (line 2)
+s: Nyújts feléje védő kart, = Stretch out over him a protecting arm (line 3)
+s: Ha küzd ellenséggel; = If he fights with an enemy; (line 4)
+s: Bal sors akit régen tép, = To the one long torn by ill fate (line 5)
+s: Hozz rá víg esztendőt, = Bring a happy year, (line 6)
+s: Megbűnhődte már e nép = This people has already suffered (line 7)
+s: A multat s jövendőt! = for the past and the future! (line 8)
+q: Melyik hungarikum? | a tokaji aszú | a pizza | a sushi
+q: Hogyan kezdődik a Himnusz? | Isten, áldd meg a magyart | Hazádnak rendületlenül | Talpra magyar, hí a haza
+q: Hol van a busójárás? | Mohácson | Egerben | Herenden
+
+# 90 | 20b | Getting, losing and proving citizenship
+o: A magyar állampolgárság megszerzése, megszűnése és a magyar állampolgárság igazolása
+g: Three words in the question, three parts in the answer. This is your own story, so you can end with yourself.
+n: The citizenship act changed in 2025 and 2026. Before the exam, compare this answer with the newest edition of the official textbook.
+w: megszerzés = acquisition
+w: honosítás = naturalisation
+w: visszahonosítás = re-naturalisation
+w: lemondás = renunciation
+w: visszavonás = revocation
+w: igazol = proves, certifies
+w: személyi igazolvány = identity card
+w: büntetlen előéletű = with no criminal record
+s: Magyar állampolgárságot születéssel, honosítással vagy visszahonosítással lehet szerezni. = Hungarian citizenship can be acquired by birth, naturalisation or re-naturalisation.
+s: Honosítást általában az kérhet, aki nyolc éve folyamatosan Magyarországon él. = Generally those who have lived in Hungary continuously for eight years may ask for naturalisation.
+s: A kérelmező legyen büntetlen előéletű, és legyen biztosított a megélhetése és a lakása. = The applicant should have no criminal record and should have a secure livelihood and home.
+s: Sikeres vizsgát kell tennie alkotmányos alapismeretekből, magyar nyelven. = He must pass an exam in basic constitutional studies in Hungarian.
+s: A honosításról a köztársasági elnök dönt. = The President of the Republic decides on naturalisation.
+s: Az új állampolgár esküt vagy fogadalmat tesz. = The new citizen takes an oath or makes a pledge.
+s: Az állampolgárság megszűnhet lemondással vagy visszavonással. = Citizenship may end by renunciation or by revocation.
+s: Lemondani csak akkor lehet, ha valaki külföldön él, és van másik állampolgársága. = It is only possible to renounce it if someone lives abroad and has another citizenship.
+s: Visszavonni akkor lehet, ha valaki hamis adatokkal szerezte meg. = It can be revoked if someone acquired it with false data.
+s: Az állampolgárságot személyi igazolvánnyal, útlevéllel vagy állampolgársági bizonyítvánnyal lehet igazolni. = Citizenship can be proved with an identity card, a passport or a citizenship certificate.
+q: Ki dönt a honosításról? | a köztársasági elnök | a polgármester | a Kúria
+q: Mivel lehet igazolni az állampolgárságot? | útlevéllel | jogosítvánnyal | bankkártyával
+q: Általában hány év után lehet honosítást kérni? | nyolc | három | húsz

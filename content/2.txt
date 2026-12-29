@@ -1,0 +1,482 @@
+# 26 | The past, part 2 | Múlt idő, határozott
+g: When the object is specific (the, a name), the past endings change: tanul**tam**, tanul**tad**, tanul**ta** (he/she), tanul**tuk** (we), tanul**tátok**, tanul**ták** (they).
+g: Front vowels: megvéd**tem**, megvéd**ted**, megvéd**te**, megvéd**tük**, megvéd**tétek**, megvéd**ték**.
+g: "They did it" is again how Hungarian says "it was done": 1000-ben **megkoronázták** Istvánt = Stephen was crowned in 1000.
+w: alapította = founded it
+w: írta = wrote it
+w: vezette = led it
+w: elfoglalta = occupied, captured it
+w: megvédte = defended it
+w: aláírták = they signed it, it was signed
+w: kivégezték = they executed him
+w: megválasztották = they elected him
+w: elvesztette = lost it
+w: megnyerte = won it
+s: Szent István alapította az államot. = Saint Stephen founded the state.
+s: A Himnuszt Kölcsey Ferenc írta. = Ferenc Kölcsey wrote the national anthem.
+s: A törökök elfoglalták Budát. = The Turks captured Buda.
+s: 1920-ban aláírták a békét. = The peace was signed in 1920.
+s: Magyarország elvesztette a háborút. = Hungary lost the war.
+q: "írta" means... | he/she wrote it | he/she writes | I wrote it
+q: "aláírták a békét" is best translated... | the peace was signed | he signs the peace | sign the peace!
+
+# 27 | Dates and ordinal numbers | Dátumok
+g: Hungarian dates go from big to small: **1956. október 23.** Year, month, day, with full stops.
+g: The full stop after a number makes it "-th": **1.** első, **2.** második, **3.** harmadik, **4.** negyedik, **5.** ötödik, **10.** tizedik, **20.** huszadik.
+g: "On the 23rd of October" is október huszonharmadik**án**, written október 23-**án**. "In 1956" is 1956-**ban**. In 1849: 1849-**ben**, because "kilenc" has front vowels.
+w: első = first
+w: második = second
+w: harmadik = third
+w: utolsó = last
+w: március = March
+w: augusztus = August
+w: október = October
+w: ünnep = holiday, celebration
+w: dátum = date
+w: kezdődött = it began
+s: Március tizenötödike nemzeti ünnep. = The fifteenth of March is a national holiday.
+s: A forradalom október huszonharmadikán kezdődött. = The revolution began on the twenty-third of October.
+s: Az első magyar király István volt. = The first Hungarian king was Stephen.
+s: Augusztus huszadika Szent István ünnepe. = The twentieth of August is the feast of Saint Stephen.
+s: Mikor született? = When were you born? (formal)
+q: How do you write 23 October 1956? | 1956. október 23. | 23. október 1956 | október 1956. 23.
+q: "in 1849" is... | 1849-ben | 1849-ban | 1849-kor
+
+# 28 | Week 4 review | Ismétlés
+r: 22-27
+
+# 29 | After, before, during, between | Névutók
+g: These small words come **after** the noun: a háború **után** (after the war), 1526 **előtt** (before 1526), a háború **alatt** (during the war), a két ország **között** (between the two countries).
+g: "After his death" uses "his death" with -a: Szent István halála **után**. This exact phrase is in exam topic 6.
+g: **szerint** = according to: a törvény szerint, az Alaptörvény szerint.
+w: után = after
+w: előtt = before, in front of
+w: alatt = under, during
+w: között = between, among
+w: mellett = next to, beside
+w: miatt = because of
+w: szerint = according to
+w: ellen = against
+w: óta = since, for
+w: halála = his/her death
+s: A háború után nehéz évek jöttek. = After the war came hard years.
+s: Az Alaptörvény szerint Magyarország köztársaság. = According to the Fundamental Law, Hungary is a republic.
+s: A magyarok a törökök ellen harcoltak. = The Hungarians fought against the Turks.
+s: Két éve élek Magyarországon. = I have lived in Hungary for two years.
+s: Mátyás halála után az ország gyenge lett. = After the death of Matthias the country became weak.
+q: "during the war" is... | a háború alatt | a háború után | alatt a háború
+q: "az Alaptörvény szerint" means... | according to the Fundamental Law | against the Fundamental Law | because of the Fundamental Law
+
+# 30 | Describing and comparing | Melléknevek
+g: Adjectives do not change before a noun: egy nagy ház, a nagy házak.
+g: Comparative **-bb**: nagy → nagy**obb** (bigger), szép → sz**ebb**, jó → **jobb** (better), sok → **több** (more). "Than" is **mint**.
+g: Superlative = **leg-** + comparative: a **legnagyobb** (the biggest), a **legfontosabb** (the most important). Use these to sound confident in the exam.
+w: fontos = important
+w: legfontosabb = most important
+w: legnagyobb = biggest
+w: több = more
+w: kevés = few, little
+w: híres = famous
+w: erős = strong
+w: gyenge = weak
+w: független = independent
+w: új = new
+s: Budapest a legnagyobb magyar város. = Budapest is the biggest Hungarian city.
+s: A Balaton a legnagyobb tó. = Balaton is the biggest lake.
+s: Mátyás híres és erős király volt. = Matthias was a famous and strong king.
+s: Az Országgyűlés legfontosabb feladata a törvényalkotás. = The most important task of the National Assembly is making laws.
+s: Magyarország kisebb, mint Németország. = Hungary is smaller than Germany.
+q: "better" is... | jobb | jóbb | legjobb
+q: "the most important" is... | a legfontosabb | a fontosabb | a nagyon fontos
+
+# 31 | Verb prefixes | Igekötők
+g: Small prefixes change a verb. **meg-** often means the action is finished: tanul (studies), **meg**tanul (learns completely). **el-** away, **ki-** out, **be-** in, **fel-** up, **le-** down, **vissza-** back.
+g: The prefix jumps behind the verb when something else is in focus or with nem: **elmegyek**, but **nem megyek el**.
+g: In a dictionary look up the word with its prefix: megválaszt, kihirdet, felold.
+w: megtanul = he/she learns (fully)
+w: elmegy = he/she goes away
+w: bemegy = he/she goes in
+w: kimegy = he/she goes out
+w: visszajön = he/she comes back
+w: felhív = he/she phones
+w: kitölt = he/she fills in (a form)
+w: aláír = he/she signs
+w: bemutat = he/she presents, introduces
+w: megszűnik = it ceases, comes to an end
+s: Kitöltöm a jelentkezési lapot. = I fill in the application form.
+s: Itt kell aláírni. = You have to sign here.
+s: Holnap visszajövök. = I will come back tomorrow.
+s: Bemutatom a legfontosabb szervezeteket. = I will present the most important organisations.
+s: Nem értettem meg a kérdést. = I didn't understand the question.
+q: Which one is right? | Nem megyek el. | Nem elmegyek. | Elnem megyek.
+q: "megszűnik" is about something that... | ends | begins | grows
+
+# 32 | "Of" in formal texts: -nak / -nek | Birtokos szerkezet
+g: -nak/-nek has two jobs. **To someone:** Annának adom (I give it to Anna). **Of something**, in longer phrases: az országnak a neve.
+g: Exam language builds chains: **az Országgyűlés elnöke** (the speaker of parliament), **a köztársasági elnök feladatai** (the tasks of the president), **a kormány tagjai** (the members of the government).
+g: Read these chains from the end: a kormány tagjai = members ← government.
+w: feladat = task
+w: feladata = its task
+w: tagjai = its members
+w: ad = he/she gives
+w: állam = state
+w: államfő = head of state
+w: kormány = government
+w: Országgyűlés = National Assembly (parliament)
+w: köztársaság = republic
+w: miniszterelnök = prime minister
+s: A köztársasági elnök az államfő. = The President of the Republic is the head of state.
+s: A kormány tagjai a miniszterek. = The members of the government are the ministers.
+s: Az Országgyűlésnek 199 képviselője van. = The National Assembly has 199 members.
+s: Mi a kormány feladata? = What is the task of the government?
+s: Odaadom a papírt az ügyintézőnek. = I give the paper to the clerk.
+q: "a kormány tagjai" is... | the members of the government | the member governs | the government's member state
+q: "köztársasági elnök" is the... | President of the Republic | Prime Minister | mayor
+
+# 33 | With: -val / -vel, and jobs | Eszközhatározó
+g: **-val/-vel** = with, by. After a consonant the v copies that consonant: busz**szal** → busszal, vonat**tal**, barát**tal**, Anná**val**, autó**val**.
+g: With me = **velem**, with you = veled, with him/her = vele, with us = velünk, with them = velük.
+g: Your job in a sentence: **... dolgozom** or **... vagyok**: Eladóként dolgozom (I work as a shop assistant). The ending **-ként** means "as".
+w: foglalkozás = occupation
+w: eladó = shop assistant
+w: takarító = cleaner
+w: szakács = cook
+w: mérnök = engineer
+w: ápoló = nurse, carer
+w: cég = company
+w: együtt = together
+w: kapcsolat = connection, relationship
+w: háztartásbeli = homemaker
+s: Busszal járok dolgozni. = I go to work by bus.
+s: Mi a foglalkozása? = What is your occupation? (formal)
+s: Egy magyar cégnél dolgozom. = I work for a Hungarian company.
+s: A családommal élek. = I live with my family.
+s: Magyarország békében él a szomszédaival. = Hungary lives in peace with its neighbours.
+q: "by train" is... | vonattal | vonatval | vonatban
+q: "szakácsként dolgozom" means... | I work as a cook | I work with a cook | I need a cook
+
+# 34 | The future and plans | Jövő idő
+g: Two easy ways. Present + time word: **Holnap megyek.** Or **fog** + -ni: tanul**ni fogok**, fogsz, fog, fogunk, fogtok, fognak.
+g: "I will be" is **leszek**, leszel, lesz, leszünk, lesztek, lesznek.
+g: Intentions at the interview: **szeretnék** maradni (I'd like to stay), **tervezem**, hogy... (I plan that...).
+w: fog = will (do)
+w: lesz = will be
+w: jövő = future
+w: terv = plan
+w: remél = he/she hopes
+w: marad = he/she stays
+w: majd = later, then (in future)
+w: egyszer = once, one day
+w: folytat = he/she continues
+w: állampolgár = citizen
+s: Magyarországon szeretnék maradni. = I would like to stay in Hungary.
+s: Jövőre vizsgázni fogok. = I will take the exam next year.
+s: Remélem, sikerülni fog. = I hope it will succeed.
+s: Magyar állampolgár leszek. = I will be a Hungarian citizen.
+s: Mik a tervei a jövőre? = What are your plans for the future? (formal)
+q: "I will study" is... | tanulni fogok | tanulok fog | tanulni leszek
+q: "leszek" means... | I will be | I was | I would like
+
+# 35 | Week 5 review | Ismétlés
+r: 29-34
+
+# 36 | Who, which, that | Aki, ami, amely, hogy
+g: **aki** = who (people). **ami / amely** = which (things, organisations). **ahol** = where. **amikor** = when. Always put a **comma** before them.
+g: **hogy** = that: Tudom, **hogy**... The comma is compulsory here too, and examiners notice it.
+g: Definition formula for the exam: **X az a szerv, amely...** = X is the body which...
+w: aki = who (joining)
+w: amely = which (joining)
+w: ahol = where (joining)
+w: amikor = when (joining)
+w: hogy = that; how
+w: szerv = body, organ
+w: szervezet = organisation
+w: gondol = he/she thinks
+w: jelent = it means
+w: szó szerint = literally
+s: A miniszter az, aki a minisztériumot vezeti. = The minister is the one who leads the ministry.
+s: Az Országgyűlés az a szerv, amely a törvényeket alkotja. = The National Assembly is the body which makes the laws.
+s: Azt gondolom, hogy ez nagyon fontos. = I think that this is very important.
+s: Budapest az a város, ahol a Parlament van. = Budapest is the city where the Parliament is.
+s: Mit jelent ez a szó? = What does this word mean?
+q: Joining word for a person: | aki | amely | ahol
+q: Before "hogy" you must write... | a comma | a full stop | nothing
+
+# 37 | Linking your ideas | Kötőszavak
+g: Five words turn loose sentences into an essay. **mert** (because), **ezért** (therefore), **de** (but), **is** (also, goes after the word), **például** (for example).
+g: Order words give structure: **először** (first), **azután** (then), **végül** (finally).
+g: **nemcsak..., hanem ... is** = not only..., but also...
+w: és = and
+w: vagy = or
+w: de = but
+w: mert = because
+w: ezért = therefore, so
+w: is = also, too
+w: például = for example
+w: először = first, firstly
+w: azután = after that, then
+w: végül = finally
+s: Azért tanulok, mert vizsgázni szeretnék. = I am studying because I'd like to take the exam.
+s: Magyarország kicsi, de nagyon szép. = Hungary is small but very beautiful.
+s: A háborút elvesztettük, ezért az ország kisebb lett. = We lost the war, therefore the country became smaller.
+s: Először a történelemről beszélek. = First I will speak about history.
+s: Mátyás nemcsak hadvezér, hanem tudós király is volt. = Matthias was not only a commander but also a learned king.
+q: "ezért" means... | therefore | because | although
+q: "for example" is... | például | végül | először
+
+# 38 | About, for, until, from | -ról, -ért, -ig, -tól
+g: **-ról/-ről** = about: a történelem**ről** beszélek. **-ért** = for (a reason, a price). **-ig** = until, as far as. **-tól/-től ... -ig** = from ... to.
+g: Reigns and periods: 1458**-tól** 1490**-ig**. Read: ezernégyszázötvennyolctól ezernégyszázkilencvenig.
+g: Opening line for any oral answer: **A ...-ról/-ről fogok beszélni.** = I am going to talk about...
+w: történelem = history
+w: irodalom = literature
+w: zene = music
+w: művészet = art
+w: tudomány = science
+w: harcol = he/she fights
+w: szabadság = freedom
+w: béke = peace
+w: uralkodott = he/she reigned
+w: időszak = period
+s: A magyar történelemről fogok beszélni. = I am going to talk about Hungarian history.
+s: Mátyás 1458-tól 1490-ig uralkodott. = Matthias reigned from 1458 to 1490.
+s: A magyarok a szabadságért harcoltak. = The Hungarians fought for freedom.
+s: A háború 1914-től 1918-ig tartott. = The war lasted from 1914 to 1918.
+s: Mennyibe kerül? = How much does it cost?
+q: "about history" is... | a történelemről | a történelemért | a történelemig
+q: "from 1914 to 1918" is... | 1914-től 1918-ig | 1914-ben 1918-ban | 1914-ig 1918-tól
+
+# 39 | -ó/-ő and -t/-tt words | Melléknévi igenevek
+g: Verb + **-ó/-ő** = the one doing it: tanul**ó** (student, studying), vezet**ő** (leader, leading), választ**ó** (voter).
+g: Verb + **-t/-tt** = the thing done: választ**ott** (elected), alapít**ott** (founded), írott (written). "A nép által választott képviselők" = representatives elected **by** (által) the people.
+g: When a long sentence looks frightening, find the verb first, then cut out the "-ott" and "-ó" parts as descriptions.
+w: vezető = leader
+w: választó = voter
+w: képviselő = representative, member of parliament
+w: által = by (doer)
+w: nép = people, nation
+w: alkotó = creator, creative
+w: működő = working, operating
+w: választott = elected
+w: született = born
+w: következő = next, following
+s: A nép által választott képviselők hozzák a törvényeket. = Representatives elected by the people make the laws.
+s: A párt vezetője beszédet mondott. = The leader of the party gave a speech.
+s: Budapesten született író. = A writer born in Budapest.
+s: A következő kérdés nehezebb. = The next question is more difficult.
+s: Minden választónak két szavazata van. = Every voter has two votes.
+q: "választó" is a... | voter | president | election
+q: "a nép által választott" means... | elected by the people | electing the people | the people's election
+
+# 40 | May, can: -hat / -het | Ható ige
+g: **-hat/-het** inside a verb = may, can, is allowed to: választ**hat** (may elect), kezdemény**ezhet** (may initiate), mehet (may go).
+g: Legal language loves it: Az elnök visszaküld**heti** a törvényt = The president may send the law back.
+g: Compare: **kell** (must), **-hat/-het** (may), **nem -hat/-het** (may not).
+w: jog = right; law
+w: kötelesség = duty
+w: kötelezettség = obligation
+w: szavaz = he/she votes
+w: szavazat = vote
+w: kezdeményez = he/she initiates
+w: javaslat = proposal
+w: dönt = he/she decides
+w: döntés = decision
+w: mindenki = everyone
+s: Tizennyolc éves kortól lehet szavazni. = You can vote from the age of eighteen.
+s: Mindenkinek joga van az élethez. = Everyone has the right to life.
+s: Az elnök visszaküldheti a törvényt. = The president may send the law back.
+s: Bejöhetek? = May I come in?
+s: A választópolgárok népszavazást kezdeményezhetnek. = Voters may initiate a referendum.
+q: "Bejöhetek?" means... | May I come in? | Must I come in? | I came in.
+q: "jog" means... | right, law | duty | vote
+
+# 41 | Building long words | Összetett szavak
+g: Long words are small words glued together. ország + gyűlés = **országgyűlés** (country assembly). alap + törvény = **alaptörvény** (basic law). nép + szavazás = **népszavazás** (people's voting).
+g: **-ság/-ség** makes an idea: szabad → szabad**ság** (freedom), egész → egész**ség** (health), köztársa**ság** (republic).
+g: **-i** makes an adjective: állam → állam**i**, Budapest → budapest**i** (small letter!). **-ás/-és** makes an action: választ → választ**ás** (election).
+w: alaptörvény = fundamental law, constitution
+w: népszavazás = referendum
+w: választás = election, choice
+w: állampolgárság = citizenship
+w: önkormányzat = local government
+w: honfoglalás = conquest of the homeland (895)
+w: szabadságharc = war of independence
+w: forradalom = revolution
+w: nemzetközi = international
+w: jogszabály = legal rule, legislation
+s: Az Alaptörvény az ország legfontosabb törvénye. = The Fundamental Law is the most important law of the country.
+s: Négyévente van országgyűlési választás. = There is a parliamentary election every four years.
+s: A honfoglalás 895-ben kezdődött. = The conquest of the homeland began in 895.
+s: 1848-ban forradalom volt Pesten. = In 1848 there was a revolution in Pest.
+s: Az önkormányzat a helyi ügyeket intézi. = The local government handles local matters.
+q: "nép" + "szavazás" is a... | referendum | parliament | population
+q: What does -ság/-ség make? | an idea or state | a person | a place
+
+# 42 | Week 6 review | Ismétlés
+r: 36-41
+
+# 43 | At the government office | A kormányablaknál
+g: The **kormányablak** is the one-stop government office. You take a number (**sorszám**), wait for it, then speak to the clerk (**ügyintéző**).
+g: Forms ask for: név, születési hely és idő, anyja neve (mother's birth name), lakcím, állampolgárság, aláírás.
+g: Polite openers: **Szeretnék...** , **Segítséget szeretnék kérni.**
+w: kormányablak = government service office
+w: ügyintéző = clerk, case officer
+w: sorszám = queue number
+w: űrlap = form
+w: kérelem = application, request
+w: aláírás = signature
+w: másolat = copy
+w: anyakönyvi kivonat = birth/marriage certificate
+w: határidő = deadline
+w: születési hely = place of birth
+s: Jó napot, honosítási kérelmet szeretnék benyújtani. = Good day, I would like to submit a naturalisation application.
+s: Milyen iratokra van szükség? = What documents are needed?
+s: Itt vannak az irataim. = Here are my documents.
+s: Mi az anyja neve? = What is your mother's name? (on forms: her birth name)
+s: Mikor lesz kész? = When will it be ready?
+q: "Határidő" is a... | deadline | border | signature
+q: "anyja neve" on a form asks for... | your mother's birth name | your maiden name | your wife's name
+
+# 44 | Health and emergencies | Egészség, vészhelyzet
+g: Emergency number: **112**. It works for ambulance, fire and police.
+g: "My head hurts" is **Fáj a fejem**: hurts the my-head.
+g: These words also help with topic 12 (police, defence).
+w: mentő = ambulance
+w: rendőrség = police
+w: rendőr = police officer
+w: tűzoltó = firefighter
+w: kórház = hospital
+w: beteg = ill, patient
+w: gyógyszer = medicine
+w: fej = head
+w: baleset = accident
+w: segítség = help
+s: Segítség! Hívjon mentőt! = Help! Call an ambulance!
+s: Fáj a fejem. = My head hurts.
+s: Baleset történt. = There has been an accident.
+s: Beteg vagyok, orvoshoz kell mennem. = I am ill, I have to go to the doctor.
+s: Hol van a legközelebbi kórház? = Where is the nearest hospital?
+q: The European emergency number is... | 112 | 199 | 911
+q: "gyógyszer" is... | medicine | doctor | illness
+
+# 45 | Writing your life story | Önéletrajz
+g: The simplified route asks for a **handwritten CV in Hungarian**. Even on the exam route, this is the best first long text you can write.
+g: Order: name, when and where you were born, parents, schools, work, family, why you live in Hungary, why you want to be a citizen. Eight to twelve sentences are enough.
+g: Copy the model below, then change the facts until every sentence is true about you. The details in it are invented.
+w: önéletrajz = CV, life story
+w: általános iskola = primary school
+w: középiskola = secondary school
+w: egyetem = university
+w: végeztem = I graduated, finished
+w: költöztem = I moved (home)
+w: házasságot kötöttem = I got married
+w: jelenleg = currently
+w: óta = since, for
+w: szívesen = gladly
+s: A nevem Kovács Anna. = My name is Anna Kovács.
+s: 1995. május 4-én születtem Belgrádban. = I was born on 4 May 1995 in Belgrade.
+s: Az általános iskolát és a középiskolát a szülővárosomban végeztem. = I finished primary and secondary school in my home town.
+s: 2018-ban költöztem Magyarországra. = I moved to Hungary in 2018.
+s: Jelenleg Budapesten élek, és egy étteremben dolgozom. = I currently live in Budapest and work in a restaurant.
+s: 2021-ben házasságot kötöttem, és van egy kislányom. = I got married in 2021 and I have a little daughter.
+s: Szeretem a magyar kultúrát és a magyar embereket. = I love Hungarian culture and Hungarian people.
+s: Szeretnék magyar állampolgár lenni, mert itt van az otthonom. = I would like to be a Hungarian citizen, because my home is here.
+q: "költöztem" is about... | moving home | getting married | finishing school
+q: How do you write 4 May 1995? | 1995. május 4. | 4. május 1995. | május 1995. 4.
+
+# 46 | Interview practice, part 1: about you | Beszélgetés 1.
+g: On the simplified route the officer judges a two-way conversation. The official notice asks for a **middle level of understanding and speaking**, and says that dialect or broken Hungarian is not a problem.
+g: Answer in **two sentences**, not one word. First the fact, then one detail.
+g: Below, listen to a question and its answer. Then say the answer with your own facts.
+w: beszélgetés = conversation
+w: születtem = I was born
+w: gyerekkor = childhood
+w: szabadidő = free time
+w: szoktam = I usually (do)
+w: főzni = to cook
+w: sétálni = to walk
+w: kedvenc = favourite
+w: étel = food, dish
+w: szokás = custom, habit
+s: Mesélne egy kicsit magáról? = Could you tell me a little about yourself?
+s: Persze. Anna vagyok, harminc éves, és Budapesten élek. = Of course. I am Anna, thirty years old, and I live in Budapest.
+s: Mióta él Magyarországon? = How long have you been living in Hungary?
+s: Nyolc éve élek itt, a családommal együtt. = I have been living here for eight years, together with my family.
+s: Mit szokott csinálni a szabadidejében? = What do you usually do in your free time?
+s: Szeretek főzni és sétálni a Duna mellett. = I like cooking and walking by the Danube.
+s: Mi a kedvenc magyar étele? = What is your favourite Hungarian dish?
+s: A gulyásleves a kedvencem, otthon is szoktam főzni. = Goulash soup is my favourite, I often cook it at home too.
+q: "Mióta él itt?" asks... | since when | why | with whom
+q: "Mesélne magáról?" asks you to... | tell about yourself | show a document | read a text
+
+# 47 | Interview practice, part 2: why Hungary? | Beszélgetés 2.
+g: Prepare true reasons in your own words. Memorised speeches sound memorised, and the officer will ask something else next.
+g: If you do not understand, ask. **Elnézést, megismételné?** is a good sentence, because it shows real communication.
+g: On the ancestry route also prepare your family line: who was Hungarian, where they lived, when they left.
+w: miért = why
+w: otthon = home, at home
+w: kultúra = culture
+w: hagyomány = tradition
+w: tartozik = he/she belongs
+w: nagyszülő = grandparent
+w: származik = he/she comes from (origin)
+w: biztonság = safety
+w: eskü = oath
+w: büszke = proud
+s: Miért szeretne magyar állampolgár lenni? = Why would you like to be a Hungarian citizen?
+s: Azért, mert itt élek, itt dolgozom, és ide tartozom. = Because I live here, I work here, and I belong here.
+s: Hol tanult meg magyarul? = Where did you learn Hungarian?
+s: Minden nap tanultam, és sokat beszéltem a szomszédaimmal. = I studied every day and talked a lot with my neighbours.
+s: Van magyar felmenője? = Do you have a Hungarian ancestor?
+s: Igen, a nagyapám magyar volt, Szegeden született. = Yes, my grandfather was Hungarian, he was born in Szeged.
+s: Milyen magyar ünnepeket ismer? = Which Hungarian holidays do you know?
+s: Március 15-ét, augusztus 20-át és október 23-át. = The 15th of March, the 20th of August and the 23rd of October.
+q: "felmenő" is an... | ancestor | exam | office
+q: You didn't understand. Best reaction: | Elnézést, megismételné? | Say nothing | Igen, igen.
+
+# 48 | Understanding the exam questions | A vizsgakérdések nyelve
+g: The official questions use a few command words again and again. **Ismertesse...** (describe, set out), **Mutassa be...** (present), **Mondja el...** (say, recite), **röviden** (briefly), **bővebben** (in more detail).
+g: The written part: 60 minutes, one (a) and one (b) question. The oral part: draw one topic, 30 minutes to prepare an outline, then answer both halves.
+g: A topic can also be only a title: "Az emberi jogok". Then you define it, list the main points and give examples.
+w: ismertesse = describe, set out (command)
+w: mutassa be = present (command)
+w: mondja el = tell, recite (command)
+w: röviden = briefly
+w: bővebben = in more detail
+w: tétel = exam topic
+w: vázlat = outline, notes
+w: írásbeli = written (exam)
+w: szóbeli = oral (exam)
+w: megfelelt = passed
+s: Ismertesse Magyarország nemzeti jelképeit! = Describe the national symbols of Hungary!
+s: Mutassa be az Európai Unió céljait! = Present the aims of the European Union!
+s: Mondja el a Himnusz első versszakát! = Recite the first verse of the national anthem!
+s: Húzzon egy tételt! = Draw a topic!
+s: Harminc perc van a vázlatra. = There are thirty minutes for the outline.
+q: "Röviden mutassa be!" means... | Present briefly! | Write a lot! | Recite by heart!
+q: How long is the written exam? | 60 minutes | 30 minutes | 90 minutes
+
+# 49 | Your essay skeleton | Így írj választ!
+g: The same skeleton works for all 40 answers. **1.** Say what it is. **2.** Say when or since when. **3.** Give three or four key facts. **4.** Give a name or example. **5.** Close with why it matters.
+g: Short correct sentences beat long broken ones. Aim for 8 to 10 sentences per question, about 25 minutes each, and keep 10 minutes to check accents and commas.
+g: Next week the real exam questions begin. Every model answer in this course is built like this.
+w: fogalom = concept
+w: legfőbb = supreme, main
+w: szerepe = its role
+w: hatályos = in force
+w: létrejött = it came into being
+w: hozzátartozik = it belongs to it
+w: esemény = event
+w: következmény = consequence
+w: összefoglalva = in summary
+w: jelentős = significant
+s: Az Alaptörvény Magyarország legfontosabb jogszabálya. = The Fundamental Law is Hungary's most important legal rule.
+s: 2012. január 1-jén lépett hatályba. = It came into force on 1 January 2012.
+s: Három fontos dolgot szeretnék kiemelni. = I would like to highlight three important things.
+s: Ennek az eseménynek súlyos következményei voltak. = This event had serious consequences.
+s: Összefoglalva, ez a téma ma is nagyon fontos. = In summary, this topic is very important today too.
+q: How long is a good answer in this plan? | 8 to 10 sentences | 2 sentences | 5 pages
+q: "következmény" means... | consequence | beginning | example
+
+# 50 | Halfway checkpoint | Félidő
+r: 1-49

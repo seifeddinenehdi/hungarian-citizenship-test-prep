@@ -1,0 +1,130 @@
+# 1 | Anna in the shop
+s: Jó napot kívánok! = Good day!
+s: Jó napot! Mit kér? = Good day! What would you like?
+s: Sót és cukrot kérek. = Salt and sugar, please.
+s: Itt van a só és a cukor. = Here is the salt and the sugar.
+s: Köszönöm szépen. Viszontlátásra! = Thank you very much. Goodbye!
+q: Mit kér Anna? (What does Anna ask for?) | salt and sugar | milk and bread | coffee
+q: Where does the text end? | with goodbye | with a question | with a price
+# 2 | A new neighbour
+s: Jó napot, Kovács Péter vagyok. = Good day, I am Péter Kovács.
+s: Örülök. Én Anna vagyok. = Pleased to meet you. I am Anna.
+s: Ön orvos? = Are you a doctor?
+s: Nem, tanár vagyok. És Ön? = No, I am a teacher. And you?
+s: Én diák vagyok, magyarul tanulok. = I am a student, I am learning Hungarian.
+s: Nagyon jó! A magyar nyelv nehéz, de szép. = Very good! Hungarian is difficult but beautiful.
+q: Mi Péter? | tanár | orvos | diák
+q: Mit tanul Anna? | magyarul | zenét | angolul
+# 3 | My flat
+s: A lakásom a városban van. = My flat is in the city.
+s: Két szoba van a lakásban. = There are two rooms in the flat.
+s: A szobában van egy nagy asztal és egy ablak. = In the room there is a big table and a window.
+s: Az asztalon van egy magyar könyv. = There is a Hungarian book on the table.
+s: Az iskola és a bolt itt van az utcában. = The school and the shop are here in the street.
+q: Hány szoba van? | kettő | három | egy
+q: Mi van az asztalon? | egy könyv | egy kávé | egy ablak
+# 4 | An ordinary day
+s: Reggel kávét iszom, és újságot olvasok. = In the morning I drink coffee and read a newspaper.
+s: Azután dolgozom egy étteremben. = Then I work in a restaurant.
+s: Kenyeret, tejet és almát veszek a boltban. = I buy bread, milk and apples in the shop.
+s: Este magyarul tanulok egy órát. = In the evening I study Hungarian for an hour.
+s: Miért? Mert szeretem ezt a nyelvet. = Why? Because I love this language.
+q: Mit iszik reggel? | kávét | tejet | vizet
+q: Mennyit tanul este? | egy órát | két órát | öt órát
+q: Hol dolgozik? | egy étteremben | egy iskolában | egy hivatalban
+# 5 | My family
+s: A családom nagy. = My family is big.
+s: Van egy bátyám és két húgom. = I have an older brother and two younger sisters.
+s: A bátyám házas, a felesége magyar. = My older brother is married, his wife is Hungarian.
+s: A szüleim nem Magyarországon élnek. = My parents do not live in Hungary.
+s: Az édesanyám ötvenöt éves, a neve Mária. = My mother is fifty-five years old, her name is Mária.
+s: Nincs autónk, de van egy kertünk. = We don't have a car but we have a garden.
+q: Hány húga van? | kettő | egy | három
+q: Kinek van magyar felesége? | a bátyjának | az apjának | a húgának
+q: Mijük nincs? | autójuk | kertjük | családjuk
+# 6 | A trip to Budapest
+s: Szombaton vonattal Budapestre utazunk. = On Saturday we travel to Budapest by train.
+s: A vonat fél kilenckor indul az állomásról. = The train leaves the station at half past eight.
+s: Budapest a Duna két partján van. = Budapest is on the two banks of the Danube.
+s: Megnézzük a Parlamentet és a hidakat. = We look at the Parliament and the bridges.
+s: Este hétkor jövünk haza. = We come home at seven in the evening.
+q: Mikor indul a vonat? | 8:30 | 9:30 | 8:00
+q: Hová utaznak? | Budapestre | Szegedre | külföldre
+q: Mit néznek meg? | a Parlamentet | az iskolát | a kórházat
+# 7 | The first king
+s: Régen Géza fejedelem vezette a magyarokat. = Long ago Prince Géza led the Hungarians.
+s: Géza fia István volt. = Géza's son was Stephen.
+s: István 1000-ben lett király. = Stephen became king in the year 1000.
+s: Templomokat épített, és keresztény országot alapított. = He built churches and founded a Christian country.
+s: 1038-ban halt meg. = He died in 1038.
+s: Augusztus 20-án ma is Szent Istvánt ünnepeljük. = On 20 August we still celebrate Saint Stephen today.
+q: Ki volt István apja? | Géza | Árpád | Mátyás
+q: Mikor lett István király? | 1000-ben | 1038-ban | 895-ben
+q: Mikor ünnepeljük? | augusztus 20-án | március 15-én | október 23-án
+# 8 | At the exam office
+s: Jó napot, szeretnék jelentkezni a vizsgára. = Good day, I would like to register for the exam.
+s: Jó napot! Ki kell töltenie ezt a lapot. = Good day! You have to fill in this form.
+s: Tessék. Mikor lesz a vizsga? = Here you are. When will the exam be?
+s: A hónap végén, kedden, kilenc órakor. = At the end of the month, on Tuesday, at nine o'clock.
+s: Hozza magával az igazolványát! = Bring your ID with you!
+s: Rendben, köszönöm a segítséget. = All right, thank you for the help.
+q: Mit kell kitölteni? | egy lapot | egy könyvet | egy újságot
+q: Hány órakor kezdődik a vizsga? | kilenckor | tízkor | nyolckor
+q: Mit kell magával hoznia? | az igazolványát | a gyermekét | egy fényképet
+# 9 | Why Budapest is famous
+s: Budapest Magyarország fővárosa és legnagyobb városa. = Budapest is the capital and biggest city of Hungary.
+s: A város két része Buda és Pest, közöttük folyik a Duna. = The two parts of the city are Buda and Pest, the Danube flows between them.
+s: A leghíresebb híd a Lánchíd. = The most famous bridge is the Chain Bridge.
+s: A Parlament a Duna mellett áll. = The Parliament stands beside the Danube.
+s: Sok ember jön ide külföldről, mert a város nagyon szép. = Many people come here from abroad because the city is very beautiful.
+q: Mi van Buda és Pest között? | a Duna | a Tisza | a Balaton
+q: Melyik a leghíresebb híd? | a Lánchíd | a Parlament | a Duna
+q: Miért jönnek ide az emberek? | mert szép a város | mert olcsó | mert kicsi
+# 10 | A letter to a friend
+s: Kedves Éva! = Dear Éva,
+s: Már két éve élek Szegeden a családommal. = I have been living in Szeged with my family for two years now.
+s: Szakácsként dolgozom, a munkám nehéz, de szeretem. = I work as a cook, my job is hard but I love it.
+s: Jövőre magyar állampolgár szeretnék lenni, ezért minden nap tanulok. = Next year I would like to be a Hungarian citizen, therefore I study every day.
+s: Remélem, hogy nyáron meglátogatsz! = I hope that you will visit me in summer!
+s: Ölel: Anna = Hugs, Anna
+q: Mi Anna foglalkozása? | szakács | tanár | eladó
+q: Miért tanul minden nap? | állampolgár szeretne lenni | orvos szeretne lenni | külföldre megy
+q: Mióta él Szegeden? | két éve | egy éve | tíz éve
+# 11 | How does a law begin?
+s: Az Országgyűlés az a szerv, amely a törvényeket alkotja. = The National Assembly is the body which makes the laws.
+s: A képviselőket a nép választja négy évre. = The representatives are elected by the people for four years.
+s: Először valaki javaslatot tesz. = First someone makes a proposal.
+s: Azután a képviselők beszélnek róla, végül szavaznak. = Then the representatives talk about it, finally they vote.
+s: Ha többen szavaznak igennel, mint nemmel, a javaslatból törvény lesz. = If more vote yes than no, the proposal becomes a law.
+q: Ki választja a képviselőket? | a nép | a kormány | a király
+q: Mi történik legvégül? | szavaznak | javaslatot tesznek | beszélnek
+q: Hány évre választják a képviselőket? | négy | öt | egy
+# 12 | What happened in 1956?
+s: 1956-ban Magyarország nem volt szabad ország. = In 1956 Hungary was not a free country.
+s: Október 23-án a diákok az utcára mentek, mert szabadságot akartak. = On 23 October the students went onto the streets because they wanted freedom.
+s: Sok munkás is csatlakozott hozzájuk. = Many workers joined them too.
+s: Néhány napig úgy látszott, hogy győztek. = For a few days it seemed that they had won.
+s: De november 4-én a szovjet hadsereg megtámadta Budapestet. = But on 4 November the Soviet army attacked Budapest.
+s: Október 23. ma nemzeti ünnep. = 23 October is a national holiday today.
+q: Miért mentek a diákok az utcára? | szabadságot akartak | ünnepeltek | vizsgáztak
+q: Ki támadta meg Budapestet? | a szovjet hadsereg | a törökök | a tatárok
+q: Mi október 23. ma? | nemzeti ünnep | munkanap | vizsganap
+# 13 | A short life story
+s: Marko a nevem, 1990-ben születtem Újvidéken. = My name is Marko, I was born in 1990 in Novi Sad.
+s: A nagymamám magyar volt, ő tanított meg az első magyar szavakra. = My grandmother was Hungarian, she taught me my first Hungarian words.
+s: Az egyetem után Magyarországra költöztem, és mérnökként kezdtem dolgozni. = After university I moved to Hungary and started to work as an engineer.
+s: Itt ismertem meg a feleségemet. = I met my wife here.
+s: Azért szeretnék állampolgár lenni, mert a gyermekeim is magyarok. = I would like to be a citizen because my children are Hungarian too.
+q: Ki tanította magyarra Markót? | a nagymamája | a felesége | egy tanár
+q: Mi a foglalkozása? | mérnök | orvos | szakács
+q: Miért szeretne állampolgár lenni? | a gyermekei magyarok | jobb munkát keres | utazni szeretne
+# 14 | Exam morning
+s: A vizsgázók háromnegyed kilenckor érkeznek, és megmutatják az irataikat. = The candidates arrive at a quarter to nine and show their documents.
+s: Kilenckor kezdődik az írásbeli vizsga, amely hatvan percig tart. = At nine the written exam begins, which lasts sixty minutes.
+s: Tíz óra után kezdődnek a szóbeli vizsgák. = After ten o'clock the oral exams begin.
+s: Anna húz egy tételt, és vázlatot készít. = Anna draws a topic and makes an outline.
+s: Azután nyugodtan, rövid mondatokban beszél a bizottság előtt. = Then she speaks calmly, in short sentences, in front of the committee.
+s: A vizsga végén azt mondják: „Gratulálunk, megfelelt!” = At the end of the exam they say: "Congratulations, you passed!"
+q: Meddig tart az írásbeli vizsga? | hatvan percig | harminc percig | két óráig
+q: Mit csinál Anna, miután tételt húz? | vázlatot készít | hazamegy | fizet
+q: Hogyan beszél Anna? | nyugodtan, rövid mondatokban | gyorsan | angolul

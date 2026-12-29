@@ -1,0 +1,493 @@
+# 1 | First words, and the two A's and E's | Jó napot!
+g: **Stress is always on the first syllable.** Every word, every time: **MA**gyar, **KÖ**szönöm, **OR**szággyűlés. Fix this today and you will already sound clearer than most learners.
+g: Every letter is always read the same way. There are no silent letters. The accent mark (á, é) does not mean stress. It means a different, longer sound.
+g: **a** is short and dark, like the o in British "hot". **á** is long and open, like "aah" at the doctor. **e** is like "bed". **é** is long, like the French é in "café".
+w: igen = yes
+w: nem = no
+w: jó = good
+w: nap = day, sun
+w: köszönöm = thank you
+w: szia = hi (informal)
+w: kérem = please
+w: ház = house
+w: kéz = hand
+w: anya = mother
+s: Jó napot kívánok! = Good day! (formal hello)
+s: Jó reggelt! = Good morning!
+s: Köszönöm szépen. = Thank you very much.
+s: Viszontlátásra! = Goodbye! (formal)
+s: Elnézést, nem értem. = Excuse me, I don't understand.
+q: Which syllable is stressed in "köszönöm"? | the first | the second | the last
+q: What does the mark on "á" tell you? | it is a different, longer sound | the stress is here | the voice goes up
+
+# 2 | S, SZ, ZS, Z, C, CS | Sziszegő hangok
+g: This is the biggest trap in Hungarian spelling. **s = "sh"** (as in ship). **sz = "s"** (as in sun). Polish readers know the reverse.
+g: **zs** is the sound in "pleasure". **z** is as in "zoo". **c** is "ts" as in "cats", never "k". **cs** is "ch" as in "church".
+g: Letters written with two signs (sz, zs, cs) count as **one letter** of the alphabet.
+w: só = salt
+w: szó = word
+w: zseb = pocket
+w: zene = music
+w: cukor = sugar
+w: csak = only
+w: szép = beautiful
+w: sok = many, a lot
+w: szám = number
+w: utca = street
+s: Ez egy szép szó. = This is a beautiful word.
+s: Sok sót kérek. = I'd like a lot of salt.
+s: Szeretem a magyar zenét. = I like Hungarian music.
+s: Csak egy cukrot kérek. = Only one sugar, please.
+s: Ez a Petőfi utca. = This is Petőfi Street.
+q: How do you pronounce the letter "s" in "sok"? | sh | s | z
+q: How do you write the English sound "s" in Hungarian? | sz | s | zs
+
+# 3 | GY, NY, TY, LY and J | Lágy hangok
+g: Put your tongue flat behind your teeth, as if you were going to say "y", and say the first consonant at the same time. **gy** is close to the d in British "duty" (never a hard g). **ny** is the sound in "canyon". **ty** is close to the t in British "tune".
+g: **ly** and **j** are the same sound: "y" as in "yes". You simply learn which word takes which spelling. **hely, milyen, ilyen** have ly. **jó, jön, haj** have j.
+g: The word **magyar** has gy in it. Say it slowly: ma-gyar.
+w: magyar = Hungarian
+w: nagy = big
+w: egy = one, a
+w: gyerek = child
+w: könyv = book
+w: nyelv = language, tongue
+w: tyúk = hen
+w: hely = place
+w: milyen = what kind of
+w: ország = country
+s: Magyarul tanulok. = I am learning Hungarian.
+s: Ez egy nagy ország. = This is a big country.
+s: Milyen ez a könyv? = What is this book like?
+s: A magyar nyelv szép. = The Hungarian language is beautiful.
+s: Itt van hely. = There is room here.
+q: "ly" in "hely" sounds like... | y in yes | l in lamp | li in million
+q: Which one is spelled correctly? | milyen | mijen | millyen
+
+# 4 | Ö, Ő, Ü, Ű and long vowels | Rövid és hosszú
+g: **ö**: say "e" and round your lips. **ü**: say "ee" and round your lips. **ő** and **ű** are the same sounds, held longer. The mark is two short strokes, not dots.
+g: Length changes meaning. **kor** is age, **kór** is disease. **öt** is five, **őt** is him or her. Hold the long vowel about twice as long.
+g: In the written exam accents are part of the spelling. Always write them: a word without its accents is a mistake.
+w: öt = five
+w: őt = him, her
+w: nő = woman
+w: idő = time, weather
+w: tűz = fire
+w: üveg = glass, bottle
+w: gyűlés = assembly, meeting
+w: kör = circle
+w: hűvös = cool, chilly
+w: víz = water
+s: Öt óra van. = It is five o'clock.
+s: Nincs idő. = There is no time.
+s: Kérek egy pohár vizet. = I'd like a glass of water.
+s: Ő egy magyar nő. = She is a Hungarian woman.
+s: Ma hűvös idő van. = The weather is cool today.
+q: "öt" means... | five | him or her | eight
+q: How is ő different from ö? | it is longer | it is stressed | it is quieter
+
+# 5 | Double consonants, the alphabet, spelling your name | Betűzés
+g: A double consonant is really held: **itt** (here), **ott** (there), **szeretettel**. Say "it-t", with a tiny stop before the release.
+g: Double sz, gy, ny, cs are written by doubling only the first letter: **ssz, ggy, nny, ccs**. Example: **hosszú** (long), **könnyű** (easy).
+g: Family name comes **first** in Hungarian: Petőfi Sándor, Kovács Anna. On forms: **vezetéknév** is the family name, **keresztnév** or **utónév** is the given name.
+w: név = name
+w: vezetéknév = family name
+w: keresztnév = given name
+w: betű = letter (a, b, c)
+w: itt = here
+w: ott = there
+w: hosszú = long
+w: könnyű = easy, light
+w: nehéz = difficult, heavy
+w: írni = to write
+s: Hogy hívják? = What is your name? (formal)
+s: Hogy írják a nevét? = How is your name spelled?
+s: Betűzze, kérem! = Please spell it!
+s: Lassabban, kérem! = More slowly, please!
+s: Megismételné, kérem? = Could you repeat that, please?
+q: In Hungarian the family name comes... | first | last | in the middle
+q: How do you write a doubled "sz"? | ssz | szsz | szz
+
+# 6 | Introducing yourself | Bemutatkozás
+g: **vagyok** = I am, **vagy** = you are, **vagyunk** = we are, **vagytok** = you (plural) are, **vannak** = they are.
+g: For he, she and it, Hungarian uses **no verb at all** when you say what someone is: **Ő tanár.** (He is a teacher.) But for where someone is, use **van**: **Ő itt van.**
+g: There is no "he" or "she". **Ő** is both. For polite "you" use **Ön**, with the same verb form as "he/she". Always use Ön with officials and examiners.
+w: én = I
+w: te = you (informal)
+w: ő = he, she
+w: mi = we
+w: ők = they
+w: Ön = you (formal)
+w: tanár = teacher
+w: diák = student
+w: orvos = doctor
+w: dolgozik = he/she works
+s: Jó napot kívánok, Anna vagyok. = Good day, I am Anna.
+s: Örülök, hogy megismerhetem. = Pleased to meet you.
+s: Budapesten élek. = I live in Budapest.
+s: Ön honnan jött? = Where did you come from? (formal)
+s: Ő tanár, én diák vagyok. = He is a teacher, I am a student.
+q: "He is a doctor" is... | Ő orvos. | Ő van orvos. | Ő orvos vagyok.
+q: Which word do you use for "you" with an examiner? | Ön | te | ő
+
+# 7 | Week 1 review | Ismétlés
+r: 1-6
+
+# 8 | Numbers 0 to 20 | Számok
+g: You need numbers for dates, addresses and years in almost every exam answer.
+g: 11 to 19 are **tizen-** plus the digit: tizenegy, tizenkettő. 20 is **húsz**.
+g: Two has two forms: **kettő** when you count, **két** before a noun: két könyv. After a number the noun stays **singular**: öt könyv, never öt könyvek.
+w: nulla = zero
+w: kettő = two
+w: három = three
+w: négy = four
+w: hat = six
+w: hét = seven, week
+w: nyolc = eight
+w: kilenc = nine
+w: tíz = ten
+w: húsz = twenty
+s: Két gyerekem van. = I have two children.
+s: Egy hét hét nap. = One week is seven days.
+s: Egy év tizenkét hónap. = One year is twelve months.
+s: Húsz tétel van a vizsgán. = There are twenty topics in the exam.
+s: Hány óra van? = What time is it?
+q: "Five books" is... | öt könyv | öt könyvek | öt könyvet
+q: Before a noun, "two" is... | két | kettő | kettes
+
+# 9 | Big numbers and years | Évszámok
+g: 21 is huszonegy, 30 **harminc**, 40 **negyven**, 50 **ötven**, 60 **hatvan**, 70 **hetven**, 80 **nyolcvan**, 90 **kilencven**, 100 **száz**, 1000 **ezer**.
+g: Years are read as whole numbers: 1848 is **ezernyolcszáznegyvennyolc**. 1956 is **ezerkilencszázötvenhat**. 2004 is **kétezer-négy**.
+g: In writing you may use digits for years. In the oral exam you must be able to say them, so practise the six years below until they are automatic.
+w: harminc = thirty
+w: negyven = forty
+w: ötven = fifty
+w: száz = hundred
+w: ezer = thousand
+w: millió = million
+w: év = year
+w: század = century
+w: születtem = I was born
+w: régi = old (things)
+s: ezer = 1000
+s: ezerötszázhuszonhat = 1526
+s: ezernyolcszáznegyvennyolc = 1848
+s: ezerkilencszázhúsz = 1920
+s: ezerkilencszázötvenhat = 1956
+s: kétezer-négy = 2004
+q: "ezernyolcszáznegyvennyolc" is... | 1848 | 1884 | 1948
+q: 70 is... | hetven | hatvan | nyolcvan
+
+# 10 | Vowel harmony, the key to all endings | Magánhangzó-harmónia
+g: Hungarian adds endings where English uses small words. Most endings have two forms, and the vowels of the word choose which one.
+g: **Back vowels** a, á, o, ó, u, ú take the -a/-o form: ház**ban** (in a house). **Front vowels** e, é, i, í, ö, ő, ü, ű take the -e form: kert**ben** (in a garden).
+g: Mixed words that contain a back vowel usually take the back form: papír**ban**. Budapest is different because its last vowel is a clear e: Budapest**en**.
+w: kert = garden
+w: iskola = school
+w: város = city
+w: falu = village
+w: bolt = shop
+w: étterem = restaurant
+w: papír = paper
+w: szoba = room
+w: lakás = flat, apartment
+w: munkahely = workplace
+s: A házban vagyok. = I am in the house.
+s: A kertben vagyok. = I am in the garden.
+s: Az iskolában tanulok. = I study at the school.
+s: Egy étteremben dolgozom. = I work in a restaurant.
+s: A városban lakom. = I live in the city.
+q: "in the school" is... | az iskolában | az iskolaben | az iskoláben
+q: Which word takes -ben? | kert | ház | város
+
+# 11 | The, a, and plurals | Névelő és többes szám
+g: "The" is **a** before a consonant and **az** before a vowel: a ház, az iskola. "A/an" is **egy**.
+g: The plural ending is **-k**, usually with a linking vowel: ház**ak**, kert**ek**, könyv**ek**, város**ok**, nő**k**. Final a and e become long: iskol**ák**, zen**ék**.
+g: **ez** = this, **az** = that. "This house" needs both words: **ez a ház**.
+w: ember = person, human
+w: emberek = people
+w: férfi = man
+w: barát = friend
+w: házak = houses
+w: városok = cities
+w: autó = car
+w: ajtó = door
+w: ablak = window
+w: asztal = table
+s: Az emberek a téren vannak. = The people are in the square.
+s: Ez a város nagyon régi. = This city is very old.
+s: A magyar városok szépek. = Hungarian cities are beautiful.
+s: Azok az én barátaim. = Those are my friends.
+s: Ez nem az én autóm. = This is not my car.
+q: "the window" is... | az ablak | a ablak | egy ablak
+q: The plural of "iskola" is... | iskolák | iskolak | iskolaok
+
+# 12 | Verbs in the present | Jelen idő
+g: Take **tanul** (he/she studies). Add endings: tanul**ok** (I), tanul**sz** (you), tanul (he/she), tanul**unk** (we), tanul**tok** (you all), tanul**nak** (they).
+g: Front vowel verbs: **beszél**: beszél**ek**, beszél**sz**, beszél, beszél**ünk**, beszél**tek**, beszél**nek**.
+g: Verbs ending in -ik take **-om/-em** for I: dolgoz**om**, lak**om**. You do not need to say "én". The ending already tells who.
+w: tanul = he/she studies
+w: beszél = he/she speaks
+w: lakik = he/she lives (at)
+w: él = he/she lives
+w: olvas = he/she reads
+w: ír = he/she writes
+w: megy = he/she goes
+w: jön = he/she comes
+w: eszik = he/she eats
+w: iszik = he/she drinks
+s: Magyarul beszélek. = I speak Hungarian.
+s: Minden nap tanulok. = I study every day.
+s: Hol laksz? = Where do you live?
+s: Szegeden lakunk. = We live in Szeged.
+s: Az emberek újságot olvasnak. = The people are reading newspapers.
+q: "We study" is... | tanulunk | tanulok | tanulnak
+q: "I live (at)" from lakik is... | lakom | lakek | lakunk
+
+# 13 | Questions, "no", and word order | Kérdések
+g: Question words: **ki** who, **mi** what, **hol** where, **mikor** when, **miért** why, **hogyan** how, **hány** how many, **melyik** which.
+g: The most important piece of information goes **right before the verb**. "**Budapesten** élek" answers "where do you live?".
+g: **nem** goes before the thing you deny: Nem értem. Nem Budapesten élek. With van, "nem van" does not exist: use **nincs** (is not) and **nincsenek** (are not).
+w: ki = who
+w: mi = what
+w: hol = where
+w: mikor = when
+w: miért = why
+w: hogyan = how
+w: hány = how many
+w: melyik = which
+w: kérdés = question
+w: válasz = answer
+s: Mikor volt a mohácsi csata? = When was the Battle of Mohács?
+s: Ki volt Szent István? = Who was Saint Stephen?
+s: Hol van a Parlament? = Where is the Parliament?
+s: Miért tanul magyarul? = Why are you learning Hungarian? (formal)
+s: Nem értem a kérdést. = I don't understand the question.
+q: "There is no question" is... | Nincs kérdés. | Nem van kérdés. | Nem kérdés van.
+q: An examiner starts with "Miért...". They want... | a reason | a date | a place
+
+# 14 | Week 2 review | Ismétlés
+r: 8-13
+
+# 15 | The object ending -t | Tárgyeset
+g: The thing you see, want, eat or read gets **-t**: könyv**et**, ház**at**, kávé**t**, víz: viz**et**. English shows this by word order. Hungarian shows it only by -t, so the word order is free.
+g: After a vowel just add -t, and lengthen a and e: alma → alm**át**, zene → zen**ét**.
+g: me = **engem**, you = **téged**, him/her = **őt**.
+w: kávé = coffee
+w: kenyér = bread
+w: alma = apple
+w: hús = meat
+w: tej = milk
+w: újság = newspaper
+w: levél = letter, leaf
+w: kér = he/she asks for
+w: vesz = he/she buys, takes
+w: lát = he/she sees
+s: Kérek egy kávét. = I'd like a coffee.
+s: Kenyeret és tejet veszek. = I buy bread and milk.
+s: Egy levelet írok. = I am writing a letter.
+s: Mit olvasol? = What are you reading?
+s: Látok egy nagy házat. = I see a big house.
+q: "I see a house" is... | Látok egy házat. | Látok egy ház. | Látok egy házban.
+q: The object form of "alma" is... | almát | almat | almet
+
+# 16 | The second set of verb endings | Határozott ragozás
+g: Hungarian verbs change when the object is a **specific, known thing**: with "the", with a name, or with this/that. Látok **egy** házat (a house). Lát**om a** házat (the house).
+g: Back vowels: tanul**om**, tanul**od**, tanul**ja**, tanul**juk**, tanul**játok**, tanul**ják**. Front vowels: szeret**em**, szeret**ed**, szeret**i**, szeret**jük**, szeret**itek**, szeret**ik**.
+g: Exam texts are full of the last form, "they do it": **választják** (they elect him), **hívják** (they call it). It often translates as "is elected", "is called".
+w: szeret = he/she loves, likes
+w: tud = he/she knows, can
+w: ismer = he/she knows (a person, a thing)
+w: ért = he/she understands
+w: választ = he/she chooses, elects
+w: hív = he/she calls
+w: véd = he/she protects
+w: vezet = he/she leads, drives
+w: törvény = law
+w: elnök = president, chairperson
+s: Szeretem Magyarországot. = I love Hungary.
+s: Értem a kérdést. = I understand the question.
+s: Nem tudom a választ. = I don't know the answer.
+s: Az elnököt öt évre választják. = The president is elected for five years.
+s: Ismerem ezt a várost. = I know this city.
+q: "I am reading THE book" is... | Olvasom a könyvet. | Olvasok a könyvet. | Olvasom egy könyvet.
+q: "választják" can be translated as... | he is elected / they elect him | he elects | we elect
+
+# 17 | There is, there isn't, I have | Van, nincs, nekem van
+g: Hungarian has **no verb "to have"**. You say "to me there is my book": **(Nekem) van egy könyvem.** The thing you have takes a "my" ending.
+g: **van** = there is, **vannak** = there are, **nincs** = there isn't, **nincsenek** = there aren't.
+g: nekem (to me), neked, neki, nekünk, nektek, nekik. Formal: Önnek.
+w: van = there is, is
+w: nincs = there is not
+w: pénz = money
+w: munka = work
+w: testvér = brother or sister
+w: gyermek = child (formal)
+w: család = family
+w: útlevél = passport
+w: igazolvány = ID card, certificate
+w: kérdésem = my question
+s: Van egy kérdésem. = I have a question.
+s: Van két testvérem. = I have two siblings.
+s: Nincs autóm. = I don't have a car.
+s: Magyarországnak hét szomszédja van. = Hungary has seven neighbours.
+s: Van Önnek igazolványa? = Do you have an ID? (formal)
+q: "I have a passport" is... | Van útlevelem. | Vagyok útlevél. | Van útlevelet.
+q: The opposite of "van" is... | nincs | nem van | nem
+
+# 18 | My, your, his | Birtokos ragok
+g: Ownership is an ending. ház**am** (my house), ház**ad** (your), ház**a** (his/her), ház**unk** (our), ház**atok**, ház**uk** (their).
+g: Front: kert**em**, kert**ed**, kert**je**, kert**ünk**, kert**etek**, kert**jük**. After a vowel: autó**m**, autó**d**, autó**ja**.
+g: "The capital **of** Hungary" is built the same way: Magyarország fővárosa, literally "Hungary its-capital". You will use this pattern in every single exam answer.
+w: főváros = capital city
+w: Magyarország = Hungary
+w: vége = its end
+w: kezdete = its beginning
+w: neve = his/her/its name
+w: férjem = my husband
+w: feleségem = my wife
+w: lakcím = home address
+w: haza = homeland
+w: tagja = its member
+s: Magyarország fővárosa Budapest. = The capital of Hungary is Budapest.
+s: Az ország neve Magyarország. = The name of the country is Hungary.
+s: A lakcímem Budapest, Váci út 10. = My address is Budapest, Váci út 10.
+s: Magyarország az Európai Unió tagja. = Hungary is a member of the European Union.
+s: A férjem magyar állampolgár. = My husband is a Hungarian citizen.
+q: "The capital of Hungary" is... | Magyarország fővárosa | Magyarország főváros | főváros Magyarországa
+q: "our house" is... | a házunk | a házam | a házuk
+
+# 19 | Family and people | A család
+g: At a citizenship interview your family is the first topic. Learn to say it without thinking.
+g: Older and younger siblings have different words: **bátyám** (my older brother), **öcsém** (my younger brother), **nővérem** (my older sister), **húgom** (my younger sister).
+g: Age: **éves vagyok** = I am ... years old. Hány éves? = How old?
+w: apa = father
+w: szülők = parents
+w: nagymama = grandmother
+w: nagyapa = grandfather
+w: báty = older brother
+w: nővér = older sister
+w: fia = his/her son
+w: lánya = his/her daughter
+w: házas = married
+w: egyedülálló = single
+s: Az édesanyám hatvan éves. = My mother is sixty years old.
+s: Van egy bátyám és egy húgom. = I have an older brother and a younger sister.
+s: A nagymamám magyar volt. = My grandmother was Hungarian.
+s: Harminc éves vagyok. = I am thirty years old.
+s: A családom külföldön él. = My family lives abroad.
+q: "nővérem" is... | my older sister | my younger sister | my wife
+q: "Hány éves?" asks about... | age | time | number of children
+
+# 20 | Where? In, on, at | Hol?
+g: **-ban/-ben** = in. **-n/-on/-en/-ön** = on, and also "in" for Budapest and most Hungarian towns: Budapest**en**, Szeged**en**, but Debrecen**ben**, Pécs**en**.
+g: **-nál/-nél** = at, by: az orvos**nál** (at the doctor's), az ablak**nál** (by the window).
+g: "In Hungary" is Magyarország**on**. Hungary is the exception. Other countries take -ban/-ben, even the ones that end in -ország: Ausztriá**ban**, Németország**ban**.
+w: Európa = Europe
+w: közép = middle, centre
+w: tér = square (place)
+w: hivatal = office (government)
+w: híd = bridge
+w: folyó = river
+w: tó = lake
+w: hegy = mountain
+w: szomszéd = neighbour
+w: külföld = foreign countries, abroad
+s: Magyarország Közép-Európában van. = Hungary is in Central Europe.
+s: Magyarországon élek. = I live in Hungary.
+s: A Parlament Budapesten van. = The Parliament is in Budapest.
+s: A hivatalban várok. = I am waiting in the office.
+s: Az asztalon van a könyv. = The book is on the table.
+q: "in Hungary" is... | Magyarországon | Magyarországban | Magyarországnál
+q: "at the doctor's" is... | az orvosnál | az orvosban | az orvoson
+
+# 21 | Week 3 review | Ismétlés
+r: 15-20
+
+# 22 | Where to? Where from? | Hová? Honnan?
+g: Each place idea has three endings: to, at, from. **Inside:** -ba/-be (into), -ban/-ben (in), -ból/-ből (out of).
+g: **Surface:** -ra/-re (onto), -on/-en/-ön (on), -ról/-ről (off, from). **Near:** -hoz/-hez/-höz (to), -nál/-nél (at), -tól/-től (from).
+g: So: Budapest**re** megyek, Budapest**en** vagyok, Budapest**ről** jövök.
+w: hová = where to
+w: honnan = where from
+w: vonat = train
+w: busz = bus
+w: állomás = station
+w: megálló = (bus) stop
+w: utazik = he/she travels
+w: érkezik = he/she arrives
+w: jobbra = to the right
+w: balra = to the left
+s: Holnap Budapestre megyek. = Tomorrow I am going to Budapest.
+s: Külföldről jöttem. = I came from abroad.
+s: A magyarok az Urál vidékéről jöttek. = The Hungarians came from the Ural region.
+s: Menjen egyenesen, aztán jobbra! = Go straight, then to the right! (formal)
+s: Orvoshoz megyek. = I am going to the doctor.
+q: "I come from Budapest" is... | Budapestről jövök. | Budapestre jövök. | Budapesten jövök.
+q: "-ba/-be" means... | into | in | out of
+
+# 23 | Time, days and months | Idő és naptár
+g: "At" a time is **-kor**: öt**kor** (at five). Hungarian clocks look forward: **fél öt** is 4:30 (halfway to five), **negyed öt** is 4:15, **háromnegyed öt** is 4:45.
+g: Days: hétfő, kedd, szerda, csütörtök, péntek, szombat, vasárnap. "On Monday" is hétfő**n**, "on Sunday" is just vasárnap.
+g: Months: január, február, március, április, május, június, július, augusztus, szeptember, október, november, december. They are written with a small letter.
+w: hétfő = Monday
+w: szerda = Wednesday
+w: péntek = Friday
+w: vasárnap = Sunday
+w: ma = today
+w: holnap = tomorrow
+w: tegnap = yesterday
+w: reggel = morning, in the morning
+w: este = evening, in the evening
+w: hónap = month
+s: A vizsga kilenc órakor kezdődik. = The exam starts at nine o'clock.
+s: Hétfőn dolgozom. = I work on Monday.
+s: Fél nyolckor indulok. = I leave at half past seven.
+s: Az írásbeli vizsga hatvan perc. = The written exam is sixty minutes.
+s: Minden este tanulok. = I study every evening.
+q: "fél öt" is... | 4:30 | 5:30 | 5:15
+q: "tegnap" means... | yesterday | tomorrow | today
+
+# 24 | Want, can, must | Akar, tud, kell
+g: The basic form "to do" ends in **-ni**: tanul**ni**, ír**ni**, beszél**ni**, menni.
+g: **szeretnék** + -ni = I would like to (polite). **akarok** = I want to. **tudok** = I can, I know how to. **lehet** = it is possible.
+g: **kell** = must. The person goes on the infinitive: tanul**nom** kell (I must study), tanul**nia** kell (he/she must).
+w: szeretnék = I would like
+w: akar = he/she wants
+w: kell = must, it is necessary
+w: lehet = it is possible
+w: szabad = allowed, free
+w: tilos = forbidden
+w: segít = he/she helps
+w: vár = he/she waits
+w: fizet = he/she pays
+w: vizsga = exam
+s: Magyar állampolgár szeretnék lenni. = I would like to be a Hungarian citizen.
+s: Sokat kell tanulnom. = I have to study a lot.
+s: Tud segíteni? = Can you help? (formal)
+s: Szeretnék jelentkezni a vizsgára. = I would like to register for the exam.
+s: Itt tilos dohányozni. = Smoking is forbidden here.
+q: "I must study" is... | Tanulnom kell. | Tanulok kell. | Kell tanulok.
+q: The most polite way to ask for something: | Szeretnék... | Akarok... | Kell...
+
+# 25 | The past, part 1 | Múlt idő
+g: History is told in the past, so this is exam grammar. The sign of the past is **-t** or **-tt**.
+g: tanul → tanul**tam** (I), tanul**tál** (you), tanul**t** (he/she), tanul**tunk** (we), tanul**tatok**, tanul**tak** (they).
+g: van → **volt** (was), **voltak** (were). lesz → **lett** (became). él → él**t**. jön → jö**tt**. megy → me**nt**. születik → szüle**tett**. meghal → megha**lt**.
+w: volt = was
+w: voltak = were
+w: lett = became
+w: élt = lived
+w: jött = came
+w: ment = went
+w: született = was born
+w: meghalt = died
+w: király = king
+w: háború = war
+s: Szent István az első magyar király volt. = Saint Stephen was the first Hungarian king.
+s: Petőfi Sándor 1823-ban született. = Sándor Petőfi was born in 1823.
+s: A háború négy évig tartott. = The war lasted four years.
+s: Tavaly jöttem Magyarországra. = I came to Hungary last year.
+s: Tegnap sokat tanultunk. = Yesterday we studied a lot.
+q: "They were" is... | voltak | volt | vannak
+q: "született" means... | was born | died | lived
